@@ -186,13 +186,30 @@ análisis independiente.
 
 ## Sección de presupuesto y contacto
 
-El home incluye una sección de presupuesto inspirada en el cuestionario público de
-marcocreativo.es/presupuesto (misma arquitectura de preguntas, con textos propios y
-adaptados a los servicios de Kristhian). Como el sitio es estático y no tiene backend,
-el formulario no hace POST a un servidor: `assets/js/presupuesto.js` valida los campos
-obligatorios, compone un mensaje de texto con todas las respuestas y lo envía por
-**WhatsApp** (`wa.me`) o por **correo** (`mailto:`). Los datos de contacto directos
-son `kristhianlizzardo@gmail.com` y el WhatsApp/teléfono publicado en el sitio.
+El home incluye una sección `#presupuesto` (dentro del área de contacto `#contact`)
+inspirada en el cuestionario público de marcocreativo.es/presupuesto: misma
+arquitectura de preguntas, con textos propios y adaptados a los servicios de
+Kristhian. Son cuatro bloques —Tus datos · Tu producto o servicio · La marca ·
+Inversión y tiempos— con las mismas preguntas del original (nombre, país, cómo nos
+conoció, producto, sector, mercado, tamaño de empresa, plan de negocio, diferencial,
+canales, web, motivo de marca, alcance, nombre, aplicaciones, presupuesto,
+experiencia previa, fecha límite y comentarios), más casillas de alcance ampliadas
+con packaging, redes, campaña y contenido con IA. Los rangos de presupuesto se
+adaptaron a dólares orientativos (de «Aún no lo defino» y «Menos de US$300» hasta
+«Más de US$5.000», con campo libre para otra moneda o monto exacto).
+
+Como el sitio es estático y no tiene backend, el formulario no hace POST a un
+servidor: `assets/js/presupuesto.js` valida los campos obligatorios (con mensajes,
+estados de error y foco), compone un mensaje de texto ordenado con todas las
+respuestas y lo envía por **WhatsApp** (`https://wa.me/584124010520`) o por
+**correo** (`mailto:kristhianlizzardo@gmail.com`; el texto completo se copia al
+portapapeles por si el cliente de correo recorta el cuerpo). Incluye botón de
+copiar, limpieza en dos clics y borrador local en `localStorage`
+(`kl_brief_draft_v1`, sin el consentimiento y sin el campo trampa). Las tarjetas
+superiores y el footer muestran los mismos datos directos: correo, WhatsApp
+**+58 412 401 0520** y teléfono. El formulario funciona igual por `http://`, por
+`file://` y en GitHub Pages, y fue verificado en 1440, 390, tema oscuro y `file://`
+(validación, mensaje `wa.me`, borrador, limpieza, 0 errores de consola).
 
 ## Contenido
 
