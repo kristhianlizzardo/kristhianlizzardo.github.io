@@ -1,0 +1,38 @@
+proyectos/minerva/f02.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-PaleAle.35z4p7epbo0jm.webp
+proyectos/minerva/f01.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-Viena.24pdv3n0bi3vw.webp
+proyectos/minerva/f05.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-Colonial.3atiol28953ms.webp
+proyectos/minerva/f00.webp https://cervezaminerva.mx/_next/static/immutable/media/01.1sendm7i1hrnl.webp
+proyectos/minerva/f06.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-Light.1b6c1yln6021h.webp
+proyectos/minerva/f04.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-Stout.0u__qs9_7m_-f.webp
+proyectos/minerva/f03.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-IPA.3wfx4w2emfmuz.webp
+proyectos/minerva/f07.webp https://cervezaminerva.mx/_next/static/immutable/media/Minerva-Cero.02y_8hbkjp8i4.webp
+proyectos/minerva/f09.webp https://cervezaminerva.mx/_next/static/immutable/media/LM-ITA.0-30zdcny9r3q.webp
+proyectos/minerva/f08.webp https://cervezaminerva.mx/_next/static/immutable/media/LM-Diosa-Blanca.1ulyxeqc2pwnb.webp
+proyectos/minerva/f13.webp https://cervezaminerva.mx/_next/static/immutable/media/03.0xu6m43q754i-.webp
+proyectos/minerva/f10.webp https://cervezaminerva.mx/_next/static/immutable/media/LM-Playacar.2o65b9cdfivoe.webp
+proyectos/minerva/f14.webp https://cervezaminerva.mx/_next/static/immutable/media/04-01.1aukww01g1y06.webp
+proyectos/minerva/f12.webp https://cervezaminerva.mx/_next/static/immutable/media/06.39qbq4z_dz8de.webp
+proyectos/minerva/f11.webp https://cervezaminerva.mx/_next/static/immutable/media/LM-SanCristobal.0nbh6c209hyma.webp
+proyectos/minerva/f15.webp https://cervezaminerva.mx/_next/static/immutable/media/04-02.3k0lfrao65gai.webp
+proyectos/minerva/f21.webp https://cervezaminerva.mx/_next/static/immutable/media/01.3hxbqcant219v.webp
+proyectos/minerva/f25.webp https://cervezaminerva.mx/_next/static/immutable/media/05.16zxv7-gwm-ch.webp
+proyectos/minerva/f16.webp https://cervezaminerva.mx/_next/static/immutable/media/04-03.3n6cn7mp4dym9.webp
+proyectos/minerva/f24.webp https://cervezaminerva.mx/_next/static/immutable/media/04.3h2uc9wc-njqm.webp
+proyectos/minerva/f23.webp https://cervezaminerva.mx/_next/static/immutable/media/03.07h07hw4lvqgh.webp
+proyectos/minerva/f18.webp https://cervezaminerva.mx/_next/static/immutable/media/04-05.2forte1xnihsm.webp
+proyectos/minerva/f17.webp https://cervezaminerva.mx/_next/static/immutable/media/04-04.065vl1-i65z7-.webp
+proyectos/minerva/f22.webp https://cervezaminerva.mx/_next/static/immutable/media/02.2z8k29m91rc9g.webp
+proyectos/minerva/f28.webp https://cervezaminerva.mx/_next/static/immutable/media/08.0qillo60j651u.webp
+proyectos/minerva/f27.webp https://cervezaminerva.mx/_next/static/immutable/media/07.1p8lkywiqgyj-.webp
+proyectos/minerva/f26.webp https://cervezaminerva.mx/_next/static/immutable/media/06.29--6wxaub_8n.webp
+proyectos/minerva/f29.webp https://cervezaminerva.mx/_next/static/immutable/media/13-01.2aeoi9tgwdkg0.webp
+
+Logotipo extraído del SVG de https://cervezaminerva.mx/
+Tipografías y colores de interfaz observados en las hojas de estilo
+https://cervezaminerva.mx/_next/static/immutable/chunks/0ed0vf8hqnxnn.css
+https://cervezaminerva.mx/_next/static/immutable/chunks/22vgm8bgwws5f.css
+RTJ.jpg   https://runthejewels.com/cdn/shop/articles/RTJ-nosavepoint-minerva2_1600x.jpg?v=1633084446
+Campaña   https://runthejewels.com/blogs/drink-past-collaborations-1/no-save-point-mezcal-ipa
+Contexto   https://forbes.com.mx/forbes-life/gourmet-cerveza-mexicana-no-save-point/
+Cartel.webp   Archivo original aportado en el chat
+Ficha.png e Identidad.html   Análisis independiente de la edición

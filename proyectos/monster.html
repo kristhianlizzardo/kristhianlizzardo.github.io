@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monster · Cola energizante — Proyecto | Kristhian López</title>
+  <meta name="description" content="Monster · Cola energizante: estudio independiente de identidad y envase para una cola energizante. Firma de OKO, paleta lima/carbón/espuma/cola, tipografía Barlow Condensed, 8 aplicaciones simuladas con IA y 3 piezas para redes.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('portfolio_theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2 3.8 16.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle></g><circle cx="12" cy="12" r="1.3" fill="currentColor"></circle></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 12s3.7-6.6 10-6.6S22 12 22 12s-3.7 6.6-10 6.6S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></g></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10v4a1 1 0 0 0 1 1h2.5L15 20V4L6.5 9H4a1 1 0 0 0-1 1Z"></path><path d="M18.5 8.5a5 5 0 0 1 0 7M7 15l1.2 4h3.2l-1-4"></path></g></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"></path></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"></rect><path d="M8.5 21h7M12 17v4M7 10.5l2.2 1.6L7 13.7M12.5 13.5h4"></path></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.5-2.2 1.6a12 12 0 0 0 6.8 6.8l1.6-2.2L21 15.5V19a2 2 0 0 1-2.2 2C10.6 20.3 3.7 13.4 3 5.2A2 2 0 0 1 5 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9Z"></path></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"></path></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="../index.html#home" aria-label="Kristhian López — inicio">Kristhian López<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="../index.html#home">Inicio</a>
+        <a class="nav__link" href="../index.html#about">Perfil</a>
+        <a class="nav__link" href="../index.html#services">Servicios</a>
+        <a class="nav__link is-active" href="../index.html#work">Proyectos</a>
+        <a class="nav__link" href="../index.html#education">Formación</a>
+        <a class="nav__link" href="../index.html#method">Método</a>
+        <a class="nav__link" href="../index.html#contact">Contacto</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm header__cta" href="../index.html#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert="">
+    <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+      <a href="../index.html#home" style="--i:0"><span>01</span>Inicio</a>
+      <a href="../index.html#about" style="--i:1"><span>02</span>Perfil</a>
+      <a href="../index.html#services" style="--i:2"><span>03</span>Servicios</a>
+      <a href="../index.html#work" style="--i:3"><span>04</span>Proyectos</a>
+      <a href="../index.html#education" style="--i:4"><span>05</span>Formación</a>
+      <a href="../index.html#method" style="--i:5"><span>06</span>Método</a>
+      <a href="../index.html#contact" style="--i:6"><span>07</span>Contacto</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+      <a href="tel:+584124010520">+58 412 401 0520</a>
+      <span>Barcelona, Venezuela</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="p-hero">
+      <div class="container">
+        <nav class="p-crumbs" aria-label="Ruta de navegación">
+          <a href="../index.html#work">Proyectos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Monster</span>
+        </nav>
+        <a class="p-back" href="../index.html#work">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Todos los proyectos
+        </a>
+        <p class="eyebrow"><span class="dot"></span>Estudio independiente · Cola energizante · N-A-G-C</p>
+        <h1 class="p-title">Monster</h1>
+        <p class="p-statement">Cola con colmillos: estudio independiente de identidad y envase para una cola energizante. El primer sonido de la campaña lo pone la anilla.</p>
+        <div class="p-hero__grid">
+          <ul class="p-meta">
+            <li><span>Sector</span><strong>Cola energizante</strong></li>
+            <li><span>Enfoque</span><strong>Identidad y envase</strong></li>
+            <li><span>Entrega</span><strong>8 aplicaciones + 3 piezas sociales</strong></li>
+          </ul>
+          <div class="p-hero__side">
+            <ul class="p-tags">
+              <li>Identidad visual</li>
+              <li>Packaging</li>
+              <li>Dirección de arte</li>
+              <li>Redes sociales</li>
+              <li>Simulaciones IA</li>
+            </ul>
+            <div class="p-hero__actions">
+              <a class="btn btn--accent btn--sm" href="Monster-Book.pdf" target="_blank" rel="noopener noreferrer">Book de marca · 24 páginas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="p-source" href="monster/Identidad.html" target="_blank" rel="noopener noreferrer">Abrir presentación original <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="p-source" href="monster/OKO.webp" target="_blank" rel="noopener noreferrer">Lámina original y aviso de uso <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <p class="tools__note" style="margin-top:2px">Estudio independiente. El logotipo de referencia se atribuye a OKO en la lámina de 2024, que pide no reproducirlo comercialmente; el paquete no incluye autorización comercial. Las aplicaciones son simulaciones generadas con IA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>01 · Sistema de marca</span>
+          <h2 class="h2 h2--xl">Cola con colmillos</h2>
+        </div>
+        <div class="p-case__grid">
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">01</span>La firma de OKO</h2>
+            <div class="p-prose">
+              <p>Dos ojos redondos, unos dientes afilados y una palabra que parece saltar hacia arriba. El nombre verde se cruza con la silueta negra: la mascota ocupa la parte superior, el nombre atraviesa la silueta y una línea de caracteres chinos cierra la base. El contorno blanco mantiene visibles los cuernos y la curva de la M; el ámbar queda reservado para la bebida.</p>
+              <figure class="brand-figure">
+                <img src="monster/Monster-OKO.png" alt="Detalle de la firma Monster de OKO sobre fondo claro" loading="lazy" decoding="async">
+                <figcaption>Detalle de la lámina sobre fondo claro · resolución limitada (476 × 322 px).</figcaption>
+              </figure>
+              <p style="margin-top:14px">El book propone conservar las tres partes juntas, dejar libre a cada lado un 10 % del ancho total del logo y probar la firma a 320 y 180 px. Sobre aluminio negro el cuerpo del personaje podría desaparecer: las simulaciones proponen un filete blanco exterior, a validar antes de aplicarlo al original.</p>
+              <p style="margin-top:14px"><a href="monster/OKO.webp" target="_blank" rel="noopener">Ver lámina original y aviso de uso ↗</a></p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">02</span>Color y tipografía</h2>
+            <div class="p-prose">
+              <p>El verde identifica la palabra; el negro une el envase y la mascota; el blanco separa los detalles pequeños y el ámbar aparece en el líquido. La paleta digital propuesta combina <strong>lima</strong>, <strong>carbón</strong>, <strong>espuma</strong> y <strong>cola</strong>; para imprimir, el book recomienda comparar muestras reales sobre aluminio y cartón.</p>
+              <ul class="palette">
+                <li class="swatch" style="background:#D0FF31"><span>#D0FF31</span></li>
+                <li class="swatch" data-on-dark="1" style="background:#101110"><span>#101110</span></li>
+                <li class="swatch" style="background:#F7F7F2"><span>#F7F7F2</span></li>
+                <li class="swatch" style="background:#D77C23"><span>#D77C23</span></li>
+              </ul>
+              <p style="margin-top:12px">Lima #D0FF31 · Carbón #101110 · Espuma #F7F7F2 · Cola #D77C23.</p>
+              <div class="type-specs">
+                <div class="type-spec">
+                  <strong>Barlow Condensed Bold</strong>
+                  <span class="type-sample type-sample--condensed">Pssst. ¡Qué fría!</span>
+                  <p>Titulares compactos en mayúsculas; en redes de 1080 px, 128 px para el título y 40 px para la línea secundaria.</p>
+                </div>
+                <div class="type-spec">
+                  <strong>Arial Regular</strong>
+                  <span class="type-sample" style="font-family:Arial,Helvetica,sans-serif">Abre la lata.</span>
+                  <p>Explicaciones y textos de apoyo. El nombre dibujado de la firma se mantiene como logotipo.</p>
+                </div>
+              </div>
+              <p style="margin-top:14px">Barlow Condensed Bold se distribuye con su licencia OFL.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">03</span>El primer sonido</h2>
+            <div class="p-prose">
+              <p>Antes del primer sorbo hay un pequeño estallido: la campaña empieza con el chasquido de la anilla y la espuma que asoma. «Cola con colmillos» une la bebida con el dibujo; en titulares breves, la sonrisa del monstruo completa la frase.</p>
+              <p>El book recomienda hablar del hielo, del sonido o del sabor, y evitar promesas de rendimiento y datos sobre ingredientes sin confirmar. La idea se despliega en tres tiempos: primero se oye la anilla, después aparece la cola contra el hielo y el cierre reúne tres latas en una misma composición.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">04</span>Lámina original y créditos</h2>
+            <div class="p-prose">
+              <p>La lámina aportada atribuye el diseño a <strong>OKO</strong> en 2024 y pide no reproducir la firma comercialmente. El paquete no incluye autorización comercial: aclara los permisos antes de publicar y, para producción, solicita el vector autorizado y los datos reales de la bebida.</p>
+              <figure class="brand-figure brand-figure--sheet">
+                <a href="monster/OKO.webp" data-full="monster/OKO.webp" data-caption="Lámina original de OKO · Logotipo de referencia atribuido a OKO (2024)" aria-label="Ampliar lámina original de OKO">
+                  <img src="monster/OKO.webp" alt="Lámina original con la firma Monster atribuida a OKO y el aviso Please do not reprint commercial" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Lámina original · el logotipo de referencia se atribuye a OKO y pide no reproducirlo comercialmente.</figcaption>
+              </figure>
+              <p style="margin-top:14px">Las simulaciones generadas con IA pueden variar en letras y trazos: sustituir el logo simulado por el archivo maestro autorizado antes de producir.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case" style="padding-top:0" id="aplicaciones">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>02 · Aplicaciones conceptuales</span>
+          <h2 class="h2 h2--xl">De la lata a la calle</h2>
+          <p class="work__note" style="max-width:560px">Ocho simulaciones con IA: lata, hielo, anilla, trío de latas, caja de seis, vehículo, refrigerador y camiseta. Selecciona una pieza para ampliarla.</p>
+        </div>
+        <div class="bottle-grid bottle-grid--4 bottle-grid--square" data-reveal>
+            <a class="bottle" href="monster/1.jpg" data-full="monster/1.jpg" data-caption="Lata frontal" aria-label="Ampliar aplicación 1: Lata frontal">
+              <img src="monster/1.jpg" alt="Lata frontal" loading="lazy" decoding="async">
+              <span>01 / Lata frontal</span>
+            </a>
+            <a class="bottle" href="monster/2.jpg" data-full="monster/2.jpg" data-caption="Cola y hielo" aria-label="Ampliar aplicación 2: Cola y hielo">
+              <img src="monster/2.jpg" alt="Cola y hielo" loading="lazy" decoding="async">
+              <span>02 / Cola y hielo</span>
+            </a>
+            <a class="bottle" href="monster/3.jpg" data-full="monster/3.jpg" data-caption="Anilla" aria-label="Ampliar aplicación 3: Anilla">
+              <img src="monster/3.jpg" alt="Anilla" loading="lazy" decoding="async">
+              <span>03 / Anilla</span>
+            </a>
+            <a class="bottle" href="monster/4.jpg" data-full="monster/4.jpg" data-caption="Trío de latas" aria-label="Ampliar aplicación 4: Trío de latas">
+              <img src="monster/4.jpg" alt="Trío de latas" loading="lazy" decoding="async">
+              <span>04 / Trío de latas</span>
+            </a>
+            <a class="bottle" href="monster/5.jpg" data-full="monster/5.jpg" data-caption="Caja de seis" aria-label="Ampliar aplicación 5: Caja de seis">
+              <img src="monster/5.jpg" alt="Caja de seis" loading="lazy" decoding="async">
+              <span>05 / Caja de seis</span>
+            </a>
+            <a class="bottle" href="monster/6.jpg" data-full="monster/6.jpg" data-caption="Vehículo" aria-label="Ampliar aplicación 6: Vehículo">
+              <img src="monster/6.jpg" alt="Vehículo" loading="lazy" decoding="async">
+              <span>06 / Vehículo</span>
+            </a>
+            <a class="bottle" href="monster/7.jpg" data-full="monster/7.jpg" data-caption="Refrigerador" aria-label="Ampliar aplicación 7: Refrigerador">
+              <img src="monster/7.jpg" alt="Refrigerador" loading="lazy" decoding="async">
+              <span>07 / Refrigerador</span>
+            </a>
+            <a class="bottle" href="monster/8.jpg" data-full="monster/8.jpg" data-caption="Camiseta" aria-label="Ampliar aplicación 8: Camiseta">
+              <img src="monster/8.jpg" alt="Camiseta" loading="lazy" decoding="async">
+              <span>08 / Camiseta</span>
+            </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case" style="padding-top:0" id="redes">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>03 · Campaña para redes</span>
+          <h2 class="h2 h2--xl">Una apertura en tres tiempos</h2>
+          <p class="work__note" style="max-width:560px">Publicación vertical, historia y cuadrado. Los tres diseños tienen archivos HTML editables con Barlow Condensed y la paleta de la marca.</p>
+        </div>
+        <div class="post-grid" data-reveal>
+            <a class="post-card" href="monster/red0.png" data-full="monster/red0.png" data-caption="Publicación vertical · Pssst. Se abrió la noche. · 1080 × 1350 px" aria-label="Ampliar pieza: Pssst. Se abrió la noche.">
+              <img src="monster/red0.png" alt="Publicación vertical: Pssst. Se abrió la noche." loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Publicación vertical</strong><span>Pssst. Se abrió la noche. · 1080 × 1350 px</span></span>
+            </a>
+            <a class="post-card" href="monster/red1.png" data-full="monster/red1.png" data-caption="Historia · Cola con colmillos. · 1080 × 1920 px" aria-label="Ampliar pieza: Cola con colmillos.">
+              <img src="monster/red1.png" alt="Historia: Cola con colmillos." loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Historia</strong><span>Cola con colmillos. · 1080 × 1920 px</span></span>
+            </a>
+            <a class="post-card" href="monster/red2.png" data-full="monster/red2.png" data-caption="Publicación cuadrada · En buena compañía. · 1080 × 1080 px" aria-label="Ampliar pieza: En buena compañía.">
+              <img src="monster/red2.png" alt="Publicación cuadrada: En buena compañía." loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Publicación cuadrada</strong><span>En buena compañía. · 1080 × 1080 px</span></span>
+            </a>
+        </div>
+        <p class="work__note" style="max-width:72ch;margin-top:20px">Composición editable: <a href="monster/red0.html" target="_blank" rel="noopener">red0.html</a> · <a href="monster/red1.html" target="_blank" rel="noopener">red1.html</a> · <a href="monster/red2.html" target="_blank" rel="noopener">red2.html</a>. Cambia los textos en los HTML y captura a 1080 × 1350, 1080 × 1920 y 1080 × 1080 respectivamente, con zoom 100 %.</p>
+      </div>
+    </section>
+
+    <nav class="p-pager container" aria-label="Navegación entre proyectos">
+      <a class="p-pager__link p-pager__prev" href="../index.html#work"><span>← Volver</span><strong>Todos los proyectos</strong></a>
+      <a class="p-pager__all" href="../index.html#work">Ver todos</a>
+      <a class="p-pager__link p-pager__next" href="coyo.html"><span>Siguiente proyecto →</span><strong>COYO TACO</strong></a>
+    </nav>
+
+    <section class="cta" id="contact">
+      <div class="container cta__grid">
+        <div data-reveal="">
+          <p class="eyebrow"><span class="dot"></span>Contacto</p>
+          <h2 class="cta__title">¿Tienes un proyecto en mente? <em>Hablemos.</em></h2>
+        </div>
+        <div class="cta__side" data-reveal="" style="--d:.12s">
+          <p>Cuéntame sobre tu marca, tu idea o tu próximo proyecto. Puedes escribirme por correo o teléfono.</p>
+          <div class="cta__actions">
+            <a class="btn btn--dark cta__btn" href="mailto:kristhianlizzardo@gmail.com">Escríbeme <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <div class="cta__links">
+              <a class="cta__mail" href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+              <a class="cta__mail" href="tel:+584124010520">+58 412 401 0520</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="../index.html#home" aria-label="Kristhian López — volver arriba">Kristhian López<span class="logo__dot">.</span></a>
+          <p>Diseñador gráfico multidisciplinario. Branding, dirección de arte, estrategia creativa e IA generativa.</p>
+          <ul class="socials">
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer" aria-label="Behance: kristhianArt" title="Behance"><span class="socials__txt" aria-hidden="true">Bē</span></a></li>
+            <li><a href="mailto:kristhianlizzardo@gmail.com" aria-label="Correo electrónico" title="Correo"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></li>
+            <li><a href="tel:+584124010520" aria-label="Teléfono" title="Teléfono"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer" aria-label="Sitio web: KristhianDesing.com" title="KristhianDesing.com"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a></li>
+          </ul>
+        </div>
+        <nav class="footer__col" aria-label="Navegación del pie">
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="../index.html#home">Inicio</a></li>
+            <li><a href="../index.html#about">Perfil</a></li>
+            <li><a href="../index.html#services">Servicios</a></li>
+            <li><a href="../index.html#work">Proyectos</a></li>
+            <li><a href="../index.html#education">Formación</a></li>
+            <li><a href="../index.html#method">Método</a></li>
+            <li><a href="../index.html#contact">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h3>Servicios</h3>
+          <ul>
+            <li>Branding e identidad visual</li>
+            <li>Dirección de arte</li>
+            <li>Estrategia y conceptualización</li>
+            <li>Diseño gráfico y publicitario</li>
+            <li>Generación de contenido con IA</li>
+            <li>Creatividad y resolución de problemas</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Contacto</h3>
+          <ul class="footer__contact">
+            <li><a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a></li>
+            <li><a href="tel:+584124010520">+58 412 401 0520</a></li>
+            <li>Barcelona, Venezuela</li>
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer">behance.net/kristhianArt</a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer">KristhianDesing.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Kristhian López. Todos los derechos reservados.</p>
+        <p>Diseño gráfico multidisciplinario — Branding · Arte · Estrategia · IA</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema">
+    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/project.js" defer></script>
+</body>
+</html>

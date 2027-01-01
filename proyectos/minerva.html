@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cerveza Minerva — Proyecto | Kristhian López</title>
+  <meta name="description" content="Cerveza Minerva: archivo visual de la marca cervecera. Firma en negro y blanco, paletas, tipografías, etiquetas de línea, variaciones ilustradas, colaboración No Save Point y archivo fotográfico.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('portfolio_theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2 3.8 16.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle></g><circle cx="12" cy="12" r="1.3" fill="currentColor"></circle></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 12s3.7-6.6 10-6.6S22 12 22 12s-3.7 6.6-10 6.6S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></g></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10v4a1 1 0 0 0 1 1h2.5L15 20V4L6.5 9H4a1 1 0 0 0-1 1Z"></path><path d="M18.5 8.5a5 5 0 0 1 0 7M7 15l1.2 4h3.2l-1-4"></path></g></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"></path></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"></rect><path d="M8.5 21h7M12 17v4M7 10.5l2.2 1.6L7 13.7M12.5 13.5h4"></path></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.5-2.2 1.6a12 12 0 0 0 6.8 6.8l1.6-2.2L21 15.5V19a2 2 0 0 1-2.2 2C10.6 20.3 3.7 13.4 3 5.2A2 2 0 0 1 5 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9Z"></path></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"></path></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="../index.html#home" aria-label="Kristhian López — inicio">Kristhian López<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="../index.html#home">Inicio</a>
+        <a class="nav__link" href="../index.html#about">Perfil</a>
+        <a class="nav__link" href="../index.html#services">Servicios</a>
+        <a class="nav__link is-active" href="../index.html#work">Proyectos</a>
+        <a class="nav__link" href="../index.html#education">Formación</a>
+        <a class="nav__link" href="../index.html#method">Método</a>
+        <a class="nav__link" href="../index.html#contact">Contacto</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm header__cta" href="../index.html#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert="">
+    <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+      <a href="../index.html#home" style="--i:0"><span>01</span>Inicio</a>
+      <a href="../index.html#about" style="--i:1"><span>02</span>Perfil</a>
+      <a href="../index.html#services" style="--i:2"><span>03</span>Servicios</a>
+      <a href="../index.html#work" style="--i:3"><span>04</span>Proyectos</a>
+      <a href="../index.html#education" style="--i:4"><span>05</span>Formación</a>
+      <a href="../index.html#method" style="--i:5"><span>06</span>Método</a>
+      <a href="../index.html#contact" style="--i:6"><span>07</span>Contacto</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+      <a href="tel:+584124010520">+58 412 401 0520</a>
+      <span>Barcelona, Venezuela</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="p-hero">
+      <div class="container">
+        <nav class="p-crumbs" aria-label="Ruta de navegación">
+          <a href="../index.html#work">Proyectos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Cerveza Minerva</span>
+        </nav>
+        <a class="p-back" href="../index.html#work">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Todos los proyectos
+        </a>
+        <p class="eyebrow"><span class="dot"></span>Archivo visual de marca · México</p>
+        <h1 class="p-title">Cerveza Minerva</h1>
+        <p class="p-statement">Una firma, muchas etiquetas: identidad cervecera, familia de envases, colaboración Mezcal IPA y archivo fotográfico.</p>
+        <div class="p-hero__grid">
+          <ul class="p-meta">
+            <li><span>Sector</span><strong>Cerveza · Bebidas</strong></li>
+            <li><span>Archivo</span><strong>Identidad, envases y fotografía</strong></li>
+            <li><span>Colaboración</span><strong>No Save Point · 2020</strong></li>
+          </ul>
+          <div class="p-hero__side">
+            <ul class="p-tags">
+              <li>Identidad visual</li>
+              <li>Packaging</li>
+              <li>Etiquetas</li>
+              <li>Fotografía</li>
+              <li>Colaboración</li>
+            </ul>
+            <div class="p-hero__actions">
+              <a class="btn btn--accent btn--sm" href="minerva/Identidad.html" target="_blank" rel="noopener noreferrer">Ficha de la edición <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="p-source" href="https://cervezaminerva.mx/" target="_blank" rel="noopener noreferrer">Fuente: cervezaminerva.mx <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <p class="tools__note" style="margin-top:2px">Estudio independiente de una identidad existente. Fotografías y marcas de sus respectivos titulares; no se atribuye la autoría de las campañas al portafolio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>01 · Identidad visual</span>
+          <h2 class="h2 h2--xl">La firma y el sistema</h2>
+        </div>
+        <div class="p-case__grid">
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">01</span>Una firma con arco y espiga</h2>
+            <div class="p-prose">
+              <p>En el cuello de la botella, en una fachada o sobre papel rasgado, la palabra Minerva conserva su arco; la espiga remata la firma por debajo. El color y la ilustración cambian de una cerveza a otra.</p>
+              <div class="brand-logos">
+                <figure class="logo-tile"><img src="minerva/Minerva.png" alt="Firma negra de Minerva" loading="lazy"><figcaption>Firma negra</figcaption></figure>
+                <figure class="logo-tile logo-tile--dark"><img src="minerva/Minerva-blanco.png" alt="Firma blanca de Minerva" loading="lazy"><figcaption>Firma blanca</figcaption></figure>
+              </div>
+              <p style="margin-top:14px">Archivos vectoriales incluidos: <a href="minerva/Minerva.svg" target="_blank" rel="noopener">Minerva.svg</a> · <a href="minerva/Minerva-blanco.svg" target="_blank" rel="noopener">Minerva-blanco.svg</a>.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">02</span>Color y tipografía</h2>
+            <div class="p-prose">
+              <p>La interfaz de la marca cervecera se apoya en azules profundos, crema y un acento ámbar. Los titulares usan <strong>Bebas Neue</strong> y la interfaz se identifica con <strong>Gotham</strong> (referencia, no redistribuida); el logotipo conserva su propio dibujo vectorial.</p>
+              <ul class="palette">
+              <li class="swatch" data-on-dark="1" style="background:#1F3565"><span>#1F3565</span></li>
+              <li class="swatch" data-on-dark="1" style="background:#16264A"><span>#16264A</span></li>
+              <li class="swatch" style="background:#F4EDDD"><span>#F4EDDD</span></li>
+              <li class="swatch" style="background:#E8A33D"><span>#E8A33D</span></li>
+              <li class="swatch" data-on-dark="1" style="background:#33415C"><span>#33415C</span></li>
+              <li class="swatch" style="background:#C9CFDF"><span>#C9CFDF</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case" style="padding-top:0">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>02 · Diseño de envases</span>
+          <h2 class="h2 h2--xl">De la etiqueta a la familia</h2>
+          <p class="work__note" style="max-width:520px">Las siete primeras referencias comparten una composición central y se distinguen por el color. Haz clic en cualquier etiqueta para ampliarla.</p>
+        </div>
+        <div class="bottle-grid" data-reveal>
+            <a class="bottle" href="minerva/f01.webp" data-full="minerva/f01.webp" data-caption="Viena" aria-label="Ampliar etiqueta Viena">
+              <img src="minerva/f01.webp" alt="Etiqueta Viena" loading="lazy" decoding="async">
+              <span>Viena</span>
+            </a>
+            <a class="bottle" href="minerva/f02.webp" data-full="minerva/f02.webp" data-caption="Pale Ale" aria-label="Ampliar etiqueta Pale Ale">
+              <img src="minerva/f02.webp" alt="Etiqueta Pale Ale" loading="lazy" decoding="async">
+              <span>Pale Ale</span>
+            </a>
+            <a class="bottle" href="minerva/f03.webp" data-full="minerva/f03.webp" data-caption="IPA" aria-label="Ampliar etiqueta IPA">
+              <img src="minerva/f03.webp" alt="Etiqueta IPA" loading="lazy" decoding="async">
+              <span>IPA</span>
+            </a>
+            <a class="bottle" href="minerva/f04.webp" data-full="minerva/f04.webp" data-caption="Stout" aria-label="Ampliar etiqueta Stout">
+              <img src="minerva/f04.webp" alt="Etiqueta Stout" loading="lazy" decoding="async">
+              <span>Stout</span>
+            </a>
+            <a class="bottle" href="minerva/f05.webp" data-full="minerva/f05.webp" data-caption="Colonial" aria-label="Ampliar etiqueta Colonial">
+              <img src="minerva/f05.webp" alt="Etiqueta Colonial" loading="lazy" decoding="async">
+              <span>Colonial</span>
+            </a>
+            <a class="bottle" href="minerva/f06.webp" data-full="minerva/f06.webp" data-caption="Lager Light" aria-label="Ampliar etiqueta Lager Light">
+              <img src="minerva/f06.webp" alt="Etiqueta Lager Light" loading="lazy" decoding="async">
+              <span>Lager Light</span>
+            </a>
+            <a class="bottle" href="minerva/f07.webp" data-full="minerva/f07.webp" data-caption="Cero" aria-label="Ampliar etiqueta Cero">
+              <img src="minerva/f07.webp" alt="Etiqueta Cero" loading="lazy" decoding="async">
+              <span>Cero</span>
+            </a>
+        </div>
+        <div class="bottle-grid bottle-grid--4" data-reveal style="margin-top:14px">
+            <a class="bottle" href="minerva/f08.webp" data-full="minerva/f08.webp" data-caption="Diosa Blanca" aria-label="Ampliar etiqueta Diosa Blanca">
+              <img src="minerva/f08.webp" alt="Etiqueta Diosa Blanca" loading="lazy" decoding="async">
+              <span>Diosa Blanca</span>
+            </a>
+            <a class="bottle" href="minerva/f09.webp" data-full="minerva/f09.webp" data-caption="ITA" aria-label="Ampliar etiqueta ITA">
+              <img src="minerva/f09.webp" alt="Etiqueta ITA" loading="lazy" decoding="async">
+              <span>ITA</span>
+            </a>
+            <a class="bottle" href="minerva/f10.webp" data-full="minerva/f10.webp" data-caption="Playacar" aria-label="Ampliar etiqueta Playacar">
+              <img src="minerva/f10.webp" alt="Etiqueta Playacar" loading="lazy" decoding="async">
+              <span>Playacar</span>
+            </a>
+            <a class="bottle" href="minerva/f11.webp" data-full="minerva/f11.webp" data-caption="San Cristóbal" aria-label="Ampliar etiqueta San Cristóbal">
+              <img src="minerva/f11.webp" alt="Etiqueta San Cristóbal" loading="lazy" decoding="async">
+              <span>San Cristóbal</span>
+            </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case" style="padding-top:0">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>03 · Colaboración 2020</span>
+          <h2 class="h2 h2--xl">No Save Point · Mezcal IPA</h2>
+        </div>
+        <div class="p-case__grid">
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">03</span>Minerva × Run the Jewels</h2>
+            <div class="p-prose">
+              <p>La edición reúne a <strong>Cerveza Minerva, Run the Jewels, Mercadorama y Mezcal Alacrán</strong> con motivo del lanzamiento de <em>Cyberpunk 2077</em>. El papel rasgado deja ver fragmentos de letras y un animal ilustrado en blanco y negro; las diagonales conducen la mirada a la etiqueta.</p>
+              <div class="collab-grid">
+                <figure class="brand-figure">
+                  <a href="minerva/Cartel.webp" data-full="minerva/Cartel.webp" data-caption="Cartel aportado · No Save Point" aria-label="Ampliar cartel de la colaboración">
+                    <img src="minerva/Cartel.webp" alt="Cartel de la colaboración No Save Point Mezcal IPA" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>Cartel aportado · 736 × 1104 px.</figcaption>
+                </figure>
+                <figure class="brand-figure brand-figure--photo">
+                  <a href="minerva/RTJ.jpg" data-full="minerva/RTJ.jpg" data-caption="Imagen publicada por Run the Jewels" aria-label="Ampliar imagen de Run the Jewels">
+                    <img src="minerva/RTJ.jpg" alt="Imagen de Run the Jewels para la colaboración" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>Imagen publicada por Run the Jewels para la campaña.</figcaption>
+                </figure>
+              </div>
+              <h3 style="margin:22px 0 4px;font-family:var(--font-display);text-transform:uppercase;font-size:22px">Paleta aproximada del cartel</h3>
+              <ul class="palette">
+              <li class="swatch" data-on-dark="1" style="background:#B4156E"><span>#B4156E</span></li>
+              <li class="swatch" data-on-dark="1" style="background:#CC318B"><span>#CC318B</span></li>
+              <li class="swatch" style="background:#3EBEC2"><span>#3EBEC2</span></li>
+              <li class="swatch" data-on-dark="1" style="background:#2C0E31"><span>#2C0E31</span></li>
+              <li class="swatch" data-on-dark="1" style="background:#141315"><span>#141315</span></li>
+              <li class="swatch" style="background:#F8F7FA"><span>#F8F7FA</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-gallery" id="fotos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><i class="dot"></i>04 · Archivo fotográfico</span>
+            <h2 class="h2 h2--xl">Del tanque a la mesa</h2>
+          </div>
+          <p class="work__note">18 imágenes: archivo fotográfico y ficha de análisis.</p>
+        </div>
+      </div>
+      <div class="container p-gallery__grid" data-gallery>
+            <figure class="p-shot">
+              <a href="minerva/Ficha.png" data-full="minerva/Ficha.png" data-caption="Ficha de análisis de la edición Minerva" aria-label="Ampliar ficha de análisis">
+                <img src="minerva/Ficha.png" alt="Ficha de análisis de la edición Minerva" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f17.webp" data-full="minerva/f17.webp" data-caption="Cervecería" aria-label="Ampliar foto 1: Cervecería">
+                <img src="minerva/f17.webp" alt="Cervecería" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f28.webp" data-full="minerva/f28.webp" data-caption="Embotellado" aria-label="Ampliar foto 2: Embotellado">
+                <img src="minerva/f28.webp" alt="Embotellado" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f14.webp" data-full="minerva/f14.webp" data-caption="Taproom Minerva" aria-label="Ampliar foto 3: Taproom Minerva">
+                <img src="minerva/f14.webp" alt="Taproom Minerva" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f29.webp" data-full="minerva/f29.webp" data-caption="Cervezas de línea" aria-label="Ampliar foto 4: Cervezas de línea">
+                <img src="minerva/f29.webp" alt="Cervezas de línea" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f13.webp" data-full="minerva/f13.webp" data-caption="Jardín" aria-label="Ampliar foto 5: Jardín">
+                <img src="minerva/f13.webp" alt="Jardín" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f15.webp" data-full="minerva/f15.webp" data-caption="Minerva Cero" aria-label="Ampliar foto 6: Minerva Cero">
+                <img src="minerva/f15.webp" alt="Minerva Cero" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f12.webp" data-full="minerva/f12.webp" data-caption="Tacos al pastor" aria-label="Ampliar foto 7: Tacos al pastor">
+                <img src="minerva/f12.webp" alt="Tacos al pastor" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f16.webp" data-full="minerva/f16.webp" data-caption="IPA en terraza" aria-label="Ampliar foto 8: IPA en terraza">
+                <img src="minerva/f16.webp" alt="IPA en terraza" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f18.webp" data-full="minerva/f18.webp" data-caption="Vaso de marca" aria-label="Ampliar foto 9: Vaso de marca">
+                <img src="minerva/f18.webp" alt="Vaso de marca" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f21.webp" data-full="minerva/f21.webp" data-caption="Lager Light" aria-label="Ampliar foto 10: Lager Light">
+                <img src="minerva/f21.webp" alt="Lager Light" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f22.webp" data-full="minerva/f22.webp" data-caption="Colonial" aria-label="Ampliar foto 11: Colonial">
+                <img src="minerva/f22.webp" alt="Colonial" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f23.webp" data-full="minerva/f23.webp" data-caption="Viena" aria-label="Ampliar foto 12: Viena">
+                <img src="minerva/f23.webp" alt="Viena" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f24.webp" data-full="minerva/f24.webp" data-caption="Stout" aria-label="Ampliar foto 13: Stout">
+                <img src="minerva/f24.webp" alt="Stout" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f25.webp" data-full="minerva/f25.webp" data-caption="Pale Ale" aria-label="Ampliar foto 14: Pale Ale">
+                <img src="minerva/f25.webp" alt="Pale Ale" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f26.webp" data-full="minerva/f26.webp" data-caption="IPA" aria-label="Ampliar foto 15: IPA">
+                <img src="minerva/f26.webp" alt="IPA" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f27.webp" data-full="minerva/f27.webp" data-caption="Stout en mesa" aria-label="Ampliar foto 16: Stout en mesa">
+                <img src="minerva/f27.webp" alt="Stout en mesa" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="minerva/f00.webp" data-full="minerva/f00.webp" data-caption="Costa" aria-label="Ampliar foto 17: Costa">
+                <img src="minerva/f00.webp" alt="Costa" loading="lazy" decoding="async">
+              </a>
+            </figure>
+      </div>
+    </section>
+
+    <nav class="p-pager container" aria-label="Navegación entre proyectos">
+      <a class="p-pager__link p-pager__prev" href="coyo.html"><span>← Proyecto anterior</span><strong>COYO TACO</strong></a>
+      <a class="p-pager__all" href="../index.html#work">Ver todos</a>
+      <a class="p-pager__link p-pager__next" href="national.html"><span>Siguiente proyecto →</span><strong>National Car Rental</strong></a>
+    </nav>
+
+    <section class="cta" id="contact">
+      <div class="container cta__grid">
+        <div data-reveal="">
+          <p class="eyebrow"><span class="dot"></span>Contacto</p>
+          <h2 class="cta__title">¿Tienes un proyecto en mente? <em>Hablemos.</em></h2>
+        </div>
+        <div class="cta__side" data-reveal="" style="--d:.12s">
+          <p>Cuéntame sobre tu marca, tu idea o tu próximo proyecto. Puedes escribirme por correo o teléfono.</p>
+          <div class="cta__actions">
+            <a class="btn btn--dark cta__btn" href="mailto:kristhianlizzardo@gmail.com">Escríbeme <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <div class="cta__links">
+              <a class="cta__mail" href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+              <a class="cta__mail" href="tel:+584124010520">+58 412 401 0520</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="../index.html#home" aria-label="Kristhian López — volver arriba">Kristhian López<span class="logo__dot">.</span></a>
+          <p>Diseñador gráfico multidisciplinario. Branding, dirección de arte, estrategia creativa e IA generativa.</p>
+          <ul class="socials">
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer" aria-label="Behance: kristhianArt" title="Behance"><span class="socials__txt" aria-hidden="true">Bē</span></a></li>
+            <li><a href="mailto:kristhianlizzardo@gmail.com" aria-label="Correo electrónico" title="Correo"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></li>
+            <li><a href="tel:+584124010520" aria-label="Teléfono" title="Teléfono"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer" aria-label="Sitio web: KristhianDesing.com" title="KristhianDesing.com"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a></li>
+          </ul>
+        </div>
+        <nav class="footer__col" aria-label="Navegación del pie">
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="../index.html#home">Inicio</a></li>
+            <li><a href="../index.html#about">Perfil</a></li>
+            <li><a href="../index.html#services">Servicios</a></li>
+            <li><a href="../index.html#work">Proyectos</a></li>
+            <li><a href="../index.html#education">Formación</a></li>
+            <li><a href="../index.html#method">Método</a></li>
+            <li><a href="../index.html#contact">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h3>Servicios</h3>
+          <ul>
+            <li>Branding e identidad visual</li>
+            <li>Dirección de arte</li>
+            <li>Estrategia y conceptualización</li>
+            <li>Diseño gráfico y publicitario</li>
+            <li>Generación de contenido con IA</li>
+            <li>Creatividad y resolución de problemas</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Contacto</h3>
+          <ul class="footer__contact">
+            <li><a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a></li>
+            <li><a href="tel:+584124010520">+58 412 401 0520</a></li>
+            <li>Barcelona, Venezuela</li>
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer">behance.net/kristhianArt</a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer">KristhianDesing.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Kristhian López. Todos los derechos reservados.</p>
+        <p>Diseño gráfico multidisciplinario — Branding · Arte · Estrategia · IA</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema">
+    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/project.js" defer></script>
+</body>
+</html>

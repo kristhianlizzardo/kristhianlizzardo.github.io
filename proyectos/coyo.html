@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COYO TACO — Proyecto | Kristhian López</title>
+  <meta name="description" content="COYO TACO: estudio visual independiente de la marca de comida callejera mexicana en Miami. Firma horizontal, paletas, tipografías, foto del adhesivo, 3 propuestas para redes y 56 fotografías.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/project.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('portfolio_theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M7 7l10 10M17 8v9H8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2 3.8 16.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle></g><circle cx="12" cy="12" r="1.3" fill="currentColor"></circle></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 12s3.7-6.6 10-6.6S22 12 22 12s-3.7 6.6-10 6.6S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></g></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 10v4a1 1 0 0 0 1 1h2.5L15 20V4L6.5 9H4a1 1 0 0 0-1 1Z"></path><path d="M18.5 8.5a5 5 0 0 1 0 7M7 15l1.2 4h3.2l-1-4"></path></g></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3Z"></path></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"></rect><path d="M8.5 21h7M12 17v4M7 10.5l2.2 1.6L7 13.7M12.5 13.5h4"></path></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.5-2.2 1.6a12 12 0 0 0 6.8 6.8l1.6-2.2L21 15.5V19a2 2 0 0 1-2.2 2C10.6 20.3 3.7 13.4 3 5.2A2 2 0 0 1 5 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"></path><circle cx="12" cy="10" r="2.6"></circle></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9Z"></path></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"></path></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="../index.html#home" aria-label="Kristhian López — inicio">Kristhian López<span class="logo__dot">.</span></a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="../index.html#home">Inicio</a>
+        <a class="nav__link" href="../index.html#about">Perfil</a>
+        <a class="nav__link" href="../index.html#services">Servicios</a>
+        <a class="nav__link is-active" href="../index.html#work">Proyectos</a>
+        <a class="nav__link" href="../index.html#education">Formación</a>
+        <a class="nav__link" href="../index.html#method">Método</a>
+        <a class="nav__link" href="../index.html#contact">Contacto</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm header__cta" href="../index.html#contact">Hablemos <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert="">
+    <nav class="mobile-menu__nav" aria-label="Navegación móvil">
+      <a href="../index.html#home" style="--i:0"><span>01</span>Inicio</a>
+      <a href="../index.html#about" style="--i:1"><span>02</span>Perfil</a>
+      <a href="../index.html#services" style="--i:2"><span>03</span>Servicios</a>
+      <a href="../index.html#work" style="--i:3"><span>04</span>Proyectos</a>
+      <a href="../index.html#education" style="--i:4"><span>05</span>Formación</a>
+      <a href="../index.html#method" style="--i:5"><span>06</span>Método</a>
+      <a href="../index.html#contact" style="--i:6"><span>07</span>Contacto</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+      <a href="tel:+584124010520">+58 412 401 0520</a>
+      <span>Barcelona, Venezuela</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="p-hero">
+      <div class="container">
+        <nav class="p-crumbs" aria-label="Ruta de navegación">
+          <a href="../index.html#work">Proyectos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">COYO TACO</span>
+        </nav>
+        <a class="p-back" href="../index.html#work">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Todos los proyectos
+        </a>
+        <p class="eyebrow"><span class="dot"></span>Estudio visual independiente · Miami</p>
+        <h1 class="p-title">COYO TACO</h1>
+        <p class="p-statement">De la cocina a la calle: el azul de COYO TACO, su firma horizontal, la fotografía de sus locales y tres propuestas editoriales para redes.</p>
+        <div class="p-hero__grid">
+          <ul class="p-meta">
+            <li><span>Sector</span><strong>Comida callejera mexicana</strong></li>
+            <li><span>Ciudad</span><strong>Miami</strong></li>
+            <li><span>Book</span><strong>24 páginas · 2027</strong></li>
+          </ul>
+          <div class="p-hero__side">
+            <ul class="p-tags">
+              <li>Identidad visual</li>
+              <li>Logotipo</li>
+              <li>Fotografía</li>
+              <li>Redes sociales</li>
+              <li>Archivo visual</li>
+            </ul>
+            <div class="p-hero__actions">
+              <a class="btn btn--accent btn--sm" href="COYO-TACO-Book.pdf" target="_blank" rel="noopener noreferrer">Book PDF · 24 páginas <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="p-source" href="coyo/Identidad.html" target="_blank" rel="noopener noreferrer">Abrir presentación original <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="p-source" href="https://www.coyo-taco.com/" target="_blank" rel="noopener noreferrer">Fuente: coyo-taco.com <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <p class="tools__note" style="margin-top:2px">Estudio visual independiente. La identidad y las fotografías proceden del sitio de COYO TACO y pertenecen a sus respectivos titulares; este book no es el manual oficial de la marca.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>01 · Sistema de marca</span>
+          <h2 class="h2 h2--xl">El azul de la esquina</h2>
+        </div>
+        <div class="p-case__grid">
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">01</span>La firma horizontal</h2>
+            <div class="p-prose">
+              <p>En la fachada de Wynwood, el azul se extiende desde el rótulo hasta las sombrillas; en la mesa vuelve a aparecer debajo de las bandejas. Las letras blancas de la firma llevan una sombra turquesa: el relleno blanco y la sombra <strong>#7ECFD4</strong> definen el contorno sobre el azul del sitio, y los remates cuadrados ensanchan las letras.</p>
+              <div class="brand-logos">
+                <figure class="logo-tile logo-tile--blue">
+                  <img src="coyo/logo.svg" alt="Firma horizontal de COYO TACO en blanco con sombra turquesa" loading="lazy" decoding="async">
+                  <figcaption>Firma horizontal · SVG maestro</figcaption>
+                </figure>
+                <figure class="logo-tile logo-tile--blue">
+                  <img src="coyo/logo.png" alt="Firma horizontal de COYO TACO en PNG transparente" loading="lazy" decoding="async">
+                  <figcaption>Firma horizontal · PNG transparente</figcaption>
+                </figure>
+              </div>
+              <p style="margin-top:14px">El archivo maestro es <code>logo.svg</code>; para aplicaciones que solo admiten mapas de bits se incluye <code>logo.png</code> con fondo transparente. El book propone reservar una unidad de margen —la altura completa de la firma—, comprobar la lectura a 200 píxeles y no deformar la proporción cuando el espacio es estrecho. Sobre blanco se pierde el interior de las letras: el soporte debe ser azul.</p>
+              <p style="margin-top:14px">Descargas: <a href="coyo/logo.svg" target="_blank" rel="noopener">logo.svg</a> · <a href="coyo/logo.png" target="_blank" rel="noopener">logo.png</a> · <a href="coyo/web.gpl">web.gpl</a> · <a href="coyo/adhesivo.gpl">adhesivo.gpl</a> · <a href="coyo/colores.css">colores.css</a>.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">02</span>El azul como referencia</h2>
+            <div class="p-prose">
+              <p>El sitio define <strong>#235BA8</strong> como color de marca y <strong>#1D336A</strong> para la interacción al pasar el cursor. El fondo más oscuro es <strong>#001221</strong> y el turquesa secundario de interfaz es <strong>#49C7CF</strong>; en el propio archivo SVG, la sombra usa <strong>#7ECFD4</strong> y el interior de las letras es blanco.</p>
+              <h3 style="margin:22px 0 4px;font-family:var(--font-display);text-transform:uppercase;font-size:22px">Paleta web y SVG</h3>
+              <ul class="palette">
+                <li class="swatch" data-on-dark="1" style="background:#235BA8"><span>#235BA8</span></li>
+                <li class="swatch" data-on-dark="1" style="background:#1D336A"><span>#1D336A</span></li>
+                <li class="swatch" data-on-dark="1" style="background:#001221"><span>#001221</span></li>
+                <li class="swatch" style="background:#49C7CF"><span>#49C7CF</span></li>
+                <li class="swatch" style="background:#7ECFD4"><span>#7ECFD4</span></li>
+                <li class="swatch" style="background:#FFFFFF"><span>#FFFFFF</span></li>
+              </ul>
+              <p style="margin-top:12px">El book recomienda usar el SVG para escalar la firma y, para impresión, solicitar una prueba con el perfil de la imprenta y el papel definitivos.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">03</span>Una voz para cada nivel</h2>
+            <div class="p-prose">
+              <p>La hoja de estilos del sitio asigna tres familias a niveles distintos: <strong>Veneer Three</strong> para los encabezados, <strong>SignPainter HouseScript</strong> para la introducción y los nombres de locales, y <strong>Helvetica Neue LT Std Ex</strong> en componentes de navegación y enlaces.</p>
+              <div class="type-specs type-specs--3">
+                <div class="type-spec">
+                  <strong>Veneer Three</strong>
+                  <span class="type-sample type-sample--condensed">Aa 0123</span>
+                  <p>Titulares del sitio.</p>
+                </div>
+                <div class="type-spec">
+                  <strong>SignPainter HouseScript</strong>
+                  <span class="type-sample type-sample--condensed">Aa 0123</span>
+                  <p>Acentos: introducción y nombres de locales.</p>
+                </div>
+                <div class="type-spec">
+                  <strong>Helvetica Neue LT Std Ex</strong>
+                  <span class="type-sample type-sample--condensed">Aa 0123</span>
+                  <p>Navegación y enlaces.</p>
+                </div>
+              </div>
+              <p style="margin-top:14px">Los nombres se presentan en Barlow Condensed (incluida en el paquete con su licencia); las tipografías comerciales del sitio no se distribuyen.</p>
+            </div>
+          </article>
+
+          <article class="p-block" data-reveal>
+            <h2 class="p-block__title"><span class="p-block__num">04</span>El taco ilustrado</h2>
+            <div class="p-prose">
+              <p>El adhesivo superpone un taco amarillo, destellos rojos y letras azules: la tortilla y los destellos interrumpen la repetición de la palabra TACOS, y el borde blanco recorta la silueta contra la superficie oscura.</p>
+              <figure class="brand-figure brand-figure--contain">
+                <a href="coyo/sticker.webp" data-full="coyo/sticker.webp" data-caption="Adhesivo con taco ilustrado · referencia aportada" aria-label="Ampliar foto del adhesivo">
+                  <img src="coyo/sticker.webp" alt="Adhesivo con taco ilustrado y la frase Tacos hasta las 4 AM" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Referencia aportada: foto del adhesivo con taco ilustrado.</figcaption>
+              </figure>
+              <p style="margin-top:14px">La frase «Hasta las 4 AM» reproduce el adhesivo; su autoría, fecha y la vigencia de ese horario no están verificadas. Consulta las <a href="coyo/fuentes.txt" target="_blank" rel="noopener">fuentes y créditos</a>.</p>
+              <h3 style="margin:22px 0 4px;font-family:var(--font-display);text-transform:uppercase;font-size:22px">Paleta aproximada del adhesivo</h3>
+              <ul class="palette palette--5">
+                <li class="swatch" data-on-dark="1" style="background:#063DCD"><span>#063DCD</span></li>
+                <li class="swatch" data-on-dark="1" style="background:#E70937"><span>#E70937</span></li>
+                <li class="swatch" style="background:#C39C45"><span>#C39C45</span></li>
+                <li class="swatch" style="background:#4498C6"><span>#4498C6</span></li>
+                <li class="swatch" style="background:#C8BAE0"><span>#C8BAE0</span></li>
+              </ul>
+              <p style="margin-top:12px">Muestras aproximadas tomadas de la foto del adhesivo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-case" style="padding-top:0" id="redes">
+      <div class="container">
+        <div class="p-case__head" data-reveal>
+          <span class="eyebrow"><i class="dot"></i>02 · Propuestas para redes</span>
+          <h2 class="h2 h2--xl">Una serie para redes</h2>
+          <p class="work__note" style="max-width:560px">Tres composiciones editoriales independientes con fotografías del sitio: publicación 4:5, historia 9:16 y cuadrado 1:1. Haz clic en cualquiera para ampliarla.</p>
+        </div>
+        <div class="post-grid" data-reveal>
+            <a class="post-card" href="coyo/post0.png" data-full="coyo/post0.png" data-caption="Publicación · ¿Con qué salsa empiezas? · 1080 × 1350 px" aria-label="Ampliar propuesta: ¿Con qué salsa empiezas?">
+              <img src="coyo/post0.png" alt="Propuesta para redes: ¿Con qué salsa empiezas?" loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Publicación</strong><span>¿Con qué salsa empiezas? · 1080 × 1350 px</span></span>
+            </a>
+            <a class="post-card" href="coyo/post1.png" data-full="coyo/post1.png" data-caption="Historia · Nos vemos en la terraza · 1080 × 1920 px" aria-label="Ampliar propuesta: Nos vemos en la terraza">
+              <img src="coyo/post1.png" alt="Propuesta para redes: Nos vemos en la terraza" loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Historia</strong><span>Nos vemos en la terraza · 1080 × 1920 px</span></span>
+            </a>
+            <a class="post-card" href="coyo/post2.png" data-full="coyo/post2.png" data-caption="Cuadrado · Para el final, churros · 1080 × 1080 px" aria-label="Ampliar propuesta: Para el final, churros">
+              <img src="coyo/post2.png" alt="Propuesta para redes: Para el final, churros" loading="lazy" decoding="async">
+              <span class="post-card__meta"><strong>Cuadrado</strong><span>Para el final, churros · 1080 × 1080 px</span></span>
+            </a>
+        </div>
+        <p class="work__note" style="max-width:72ch;margin-top:20px">Composición editable: <a href="coyo/post0.html" target="_blank" rel="noopener">post0.html</a> · <a href="coyo/post1.html" target="_blank" rel="noopener">post1.html</a> · <a href="coyo/post2.html" target="_blank" rel="noopener">post2.html</a>. Antes de publicar, el book propone abrir la pieza en un teléfono y comprobar que el mensaje se entienda sin ampliar y que la interfaz de la red social no lo cubra.</p>
+      </div>
+    </section>
+
+    <section class="p-gallery" id="fotos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow"><i class="dot"></i>03 · Archivo visual</span>
+            <h2 class="h2 h2--xl">56 fotografías</h2>
+          </div>
+          <p class="work__note">Espacios, gastronomía, equipo y comunidad. Abre cualquier imagen para verla completa.</p>
+        </div>
+      </div>
+      <div class="container p-gallery__grid" data-gallery>
+            <figure class="p-shot">
+              <a href="coyo/00.webp" data-full="coyo/00.webp" data-caption="Wynwood · Fachada" aria-label="Ampliar foto 1 de 56: Wynwood · Fachada">
+                <img src="coyo/00.webp" alt="Wynwood · Fachada" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/01.webp" data-full="coyo/01.webp" data-caption="Brickell · Terraza" aria-label="Ampliar foto 2 de 56: Brickell · Terraza">
+                <img src="coyo/01.webp" alt="Brickell · Terraza" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/02.webp" data-full="coyo/02.webp" data-caption="Coral Gables · Acceso" aria-label="Ampliar foto 3 de 56: Coral Gables · Acceso">
+                <img src="coyo/02.webp" alt="Coral Gables · Acceso" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/03.webp" data-full="coyo/03.webp" data-caption="Fort Lauderdale · Salón" aria-label="Ampliar foto 4 de 56: Fort Lauderdale · Salón">
+                <img src="coyo/03.webp" alt="Fort Lauderdale · Salón" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/04.webp" data-full="coyo/04.webp" data-caption="South Miami · Interior" aria-label="Ampliar foto 5 de 56: South Miami · Interior">
+                <img src="coyo/04.webp" alt="South Miami · Interior" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/05.webp" data-full="coyo/05.webp" data-caption="Mesa compartida" aria-label="Ampliar foto 6 de 56: Mesa compartida">
+                <img src="coyo/05.webp" alt="Mesa compartida" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/06.webp" data-full="coyo/06.webp" data-caption="Vaso con emblema" aria-label="Ampliar foto 7 de 56: Vaso con emblema">
+                <img src="coyo/06.webp" alt="Vaso con emblema" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/07.webp" data-full="coyo/07.webp" data-caption="Tacos y salsas" aria-label="Ampliar foto 8 de 56: Tacos y salsas">
+                <img src="coyo/07.webp" alt="Tacos y salsas" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/08.webp" data-full="coyo/08.webp" data-caption="Bebida y mesa" aria-label="Ampliar foto 9 de 56: Bebida y mesa">
+                <img src="coyo/08.webp" alt="Bebida y mesa" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/09.webp" data-full="coyo/09.webp" data-caption="Selección de platos" aria-label="Ampliar foto 10 de 56: Selección de platos">
+                <img src="coyo/09.webp" alt="Selección de platos" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/10.webp" data-full="coyo/10.webp" data-caption="Vaso en exterior" aria-label="Ampliar foto 11 de 56: Vaso en exterior">
+                <img src="coyo/10.webp" alt="Vaso en exterior" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/11.webp" data-full="coyo/11.webp" data-caption="Comensales" aria-label="Ampliar foto 12 de 56: Comensales">
+                <img src="coyo/11.webp" alt="Comensales" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/12.webp" data-full="coyo/12.webp" data-caption="Equipo fundador" aria-label="Ampliar foto 13 de 56: Equipo fundador">
+                <img src="coyo/12.webp" alt="Equipo fundador" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/13.webp" data-full="coyo/13.webp" data-caption="Preparación de ingredientes" aria-label="Ampliar foto 14 de 56: Preparación de ingredientes">
+                <img src="coyo/13.webp" alt="Preparación de ingredientes" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/14.webp" data-full="coyo/14.webp" data-caption="Cocina" aria-label="Ampliar foto 15 de 56: Cocina">
+                <img src="coyo/14.webp" alt="Cocina" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/15.webp" data-full="coyo/15.webp" data-caption="Servicio de barra" aria-label="Ampliar foto 16 de 56: Servicio de barra">
+                <img src="coyo/15.webp" alt="Servicio de barra" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/16.webp" data-full="coyo/16.webp" data-caption="Entrega de tacos" aria-label="Ampliar foto 17 de 56: Entrega de tacos">
+                <img src="coyo/16.webp" alt="Entrega de tacos" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/17.webp" data-full="coyo/17.webp" data-caption="Retrato de equipo" aria-label="Ampliar foto 18 de 56: Retrato de equipo">
+                <img src="coyo/17.webp" alt="Retrato de equipo" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/18.webp" data-full="coyo/18.webp" data-caption="Atención en caja" aria-label="Ampliar foto 19 de 56: Atención en caja">
+                <img src="coyo/18.webp" alt="Atención en caja" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/19.webp" data-full="coyo/19.webp" data-caption="Preparación en barra" aria-label="Ampliar foto 20 de 56: Preparación en barra">
+                <img src="coyo/19.webp" alt="Preparación en barra" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/20.webp" data-full="coyo/20.webp" data-caption="Personal de sala" aria-label="Ampliar foto 21 de 56: Personal de sala">
+                <img src="coyo/20.webp" alt="Personal de sala" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/27.webp" data-full="coyo/27.webp" data-caption="Kit de salsas" aria-label="Ampliar foto 22 de 56: Kit de salsas">
+                <img src="coyo/27.webp" alt="Kit de salsas" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/28.webp" data-full="coyo/28.webp" data-caption="Brindis en terraza" aria-label="Ampliar foto 23 de 56: Brindis en terraza">
+                <img src="coyo/28.webp" alt="Brindis en terraza" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/29.webp" data-full="coyo/29.webp" data-caption="Detalle del relleno" aria-label="Ampliar foto 24 de 56: Detalle del relleno">
+                <img src="coyo/29.webp" alt="Detalle del relleno" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/30.webp" data-full="coyo/30.webp" data-caption="Bebida para compartir" aria-label="Ampliar foto 25 de 56: Bebida para compartir">
+                <img src="coyo/30.webp" alt="Bebida para compartir" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/31.webp" data-full="coyo/31.webp" data-caption="Montaje del servicio" aria-label="Ampliar foto 26 de 56: Montaje del servicio">
+                <img src="coyo/31.webp" alt="Montaje del servicio" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/32.webp" data-full="coyo/32.webp" data-caption="Guacamole" aria-label="Ampliar foto 27 de 56: Guacamole">
+                <img src="coyo/32.webp" alt="Guacamole" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/33.webp" data-full="coyo/33.webp" data-caption="Churros" aria-label="Ampliar foto 28 de 56: Churros">
+                <img src="coyo/33.webp" alt="Churros" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/34.webp" data-full="coyo/34.webp" data-caption="Fachada de noche" aria-label="Ampliar foto 29 de 56: Fachada de noche">
+                <img src="coyo/34.webp" alt="Fachada de noche" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/35.webp" data-full="coyo/35.webp" data-caption="Encuentro en terraza" aria-label="Ampliar foto 30 de 56: Encuentro en terraza">
+                <img src="coyo/35.webp" alt="Encuentro en terraza" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/36.webp" data-full="coyo/36.webp" data-caption="Bandejas de servicio" aria-label="Ampliar foto 31 de 56: Bandejas de servicio">
+                <img src="coyo/36.webp" alt="Bandejas de servicio" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/37.webp" data-full="coyo/37.webp" data-caption="Música en directo" aria-label="Ampliar foto 32 de 56: Música en directo">
+                <img src="coyo/37.webp" alt="Música en directo" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/38.webp" data-full="coyo/38.webp" data-caption="Tacos en mano" aria-label="Ampliar foto 33 de 56: Tacos en mano">
+                <img src="coyo/38.webp" alt="Tacos en mano" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/39.webp" data-full="coyo/39.webp" data-caption="Pista de baile" aria-label="Ampliar foto 34 de 56: Pista de baile">
+                <img src="coyo/39.webp" alt="Pista de baile" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/40.webp" data-full="coyo/40.webp" data-caption="Detalle de fachada" aria-label="Ampliar foto 35 de 56: Detalle de fachada">
+                <img src="coyo/40.webp" alt="Detalle de fachada" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/41.webp" data-full="coyo/41.webp" data-caption="Acceso bajo las palmeras" aria-label="Ampliar foto 36 de 56: Acceso bajo las palmeras">
+                <img src="coyo/41.webp" alt="Acceso bajo las palmeras" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/42.webp" data-full="coyo/42.webp" data-caption="Patio y rótulo" aria-label="Ampliar foto 37 de 56: Patio y rótulo">
+                <img src="coyo/42.webp" alt="Patio y rótulo" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/43.webp" data-full="coyo/43.webp" data-caption="Exterior con vegetación" aria-label="Ampliar foto 38 de 56: Exterior con vegetación">
+                <img src="coyo/43.webp" alt="Exterior con vegetación" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/44.webp" data-full="coyo/44.webp" data-caption="Barra nocturna" aria-label="Ampliar foto 39 de 56: Barra nocturna">
+                <img src="coyo/44.webp" alt="Barra nocturna" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/45.webp" data-full="coyo/45.webp" data-caption="Sala y luces" aria-label="Ampliar foto 40 de 56: Sala y luces">
+                <img src="coyo/45.webp" alt="Sala y luces" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/46.webp" data-full="coyo/46.webp" data-caption="Encuentro en la mesa" aria-label="Ampliar foto 41 de 56: Encuentro en la mesa">
+                <img src="coyo/46.webp" alt="Encuentro en la mesa" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/47.webp" data-full="coyo/47.webp" data-caption="Vista cenital" aria-label="Ampliar foto 42 de 56: Vista cenital">
+                <img src="coyo/47.webp" alt="Vista cenital" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/48.webp" data-full="coyo/48.webp" data-caption="Servicio en sala" aria-label="Ampliar foto 43 de 56: Servicio en sala">
+                <img src="coyo/48.webp" alt="Servicio en sala" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/49.webp" data-full="coyo/49.webp" data-caption="Bandejas sobre azul" aria-label="Ampliar foto 44 de 56: Bandejas sobre azul">
+                <img src="coyo/49.webp" alt="Bandejas sobre azul" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/50.webp" data-full="coyo/50.webp" data-caption="Terraza y sombrillas" aria-label="Ampliar foto 45 de 56: Terraza y sombrillas">
+                <img src="coyo/50.webp" alt="Terraza y sombrillas" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/51.webp" data-full="coyo/51.webp" data-caption="Tacos y bebida" aria-label="Ampliar foto 46 de 56: Tacos y bebida">
+                <img src="coyo/51.webp" alt="Tacos y bebida" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/52.webp" data-full="coyo/52.webp" data-caption="Preparación en barra" aria-label="Ampliar foto 47 de 56: Preparación en barra">
+                <img src="coyo/52.webp" alt="Preparación en barra" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/53.webp" data-full="coyo/53.webp" data-caption="Vaso y mosaico" aria-label="Ampliar foto 48 de 56: Vaso y mosaico">
+                <img src="coyo/53.webp" alt="Vaso y mosaico" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/54.webp" data-full="coyo/54.webp" data-caption="Bandeja metálica" aria-label="Ampliar foto 49 de 56: Bandeja metálica">
+                <img src="coyo/54.webp" alt="Bandeja metálica" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/55.webp" data-full="coyo/55.webp" data-caption="Tacos y acompañantes" aria-label="Ampliar foto 50 de 56: Tacos y acompañantes">
+                <img src="coyo/55.webp" alt="Tacos y acompañantes" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/56.webp" data-full="coyo/56.webp" data-caption="Comida en grupo" aria-label="Ampliar foto 51 de 56: Comida en grupo">
+                <img src="coyo/56.webp" alt="Comida en grupo" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/57.webp" data-full="coyo/57.webp" data-caption="Encuentro al aire libre" aria-label="Ampliar foto 52 de 56: Encuentro al aire libre">
+                <img src="coyo/57.webp" alt="Encuentro al aire libre" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/58.webp" data-full="coyo/58.webp" data-caption="Evento de día" aria-label="Ampliar foto 53 de 56: Evento de día">
+                <img src="coyo/58.webp" alt="Evento de día" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/59.webp" data-full="coyo/59.webp" data-caption="Punto móvil" aria-label="Ampliar foto 54 de 56: Punto móvil">
+                <img src="coyo/59.webp" alt="Punto móvil" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/60.webp" data-full="coyo/60.webp" data-caption="Celebración" aria-label="Ampliar foto 55 de 56: Celebración">
+                <img src="coyo/60.webp" alt="Celebración" loading="lazy" decoding="async">
+              </a>
+            </figure>
+            <figure class="p-shot">
+              <a href="coyo/61.webp" data-full="coyo/61.webp" data-caption="Comunidad" aria-label="Ampliar foto 56 de 56: Comunidad">
+                <img src="coyo/61.webp" alt="Comunidad" loading="lazy" decoding="async">
+              </a>
+            </figure>
+      </div>
+    </section>
+
+    <nav class="p-pager container" aria-label="Navegación entre proyectos">
+      <a class="p-pager__link p-pager__prev" href="monster.html"><span>← Proyecto anterior</span><strong>Monster</strong></a>
+      <a class="p-pager__all" href="../index.html#work">Ver todos</a>
+      <a class="p-pager__link p-pager__next" href="minerva.html"><span>Siguiente proyecto →</span><strong>Cerveza Minerva</strong></a>
+    </nav>
+
+    <section class="cta" id="contact">
+      <div class="container cta__grid">
+        <div data-reveal="">
+          <p class="eyebrow"><span class="dot"></span>Contacto</p>
+          <h2 class="cta__title">¿Tienes un proyecto en mente? <em>Hablemos.</em></h2>
+        </div>
+        <div class="cta__side" data-reveal="" style="--d:.12s">
+          <p>Cuéntame sobre tu marca, tu idea o tu próximo proyecto. Puedes escribirme por correo o teléfono.</p>
+          <div class="cta__actions">
+            <a class="btn btn--dark cta__btn" href="mailto:kristhianlizzardo@gmail.com">Escríbeme <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <div class="cta__links">
+              <a class="cta__mail" href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a>
+              <a class="cta__mail" href="tel:+584124010520">+58 412 401 0520</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="../index.html#home" aria-label="Kristhian López — volver arriba">Kristhian López<span class="logo__dot">.</span></a>
+          <p>Diseñador gráfico multidisciplinario. Branding, dirección de arte, estrategia creativa e IA generativa.</p>
+          <ul class="socials">
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer" aria-label="Behance: kristhianArt" title="Behance"><span class="socials__txt" aria-hidden="true">Bē</span></a></li>
+            <li><a href="mailto:kristhianlizzardo@gmail.com" aria-label="Correo electrónico" title="Correo"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></li>
+            <li><a href="tel:+584124010520" aria-label="Teléfono" title="Teléfono"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer" aria-label="Sitio web: KristhianDesing.com" title="KristhianDesing.com"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></a></li>
+          </ul>
+        </div>
+        <nav class="footer__col" aria-label="Navegación del pie">
+          <h3>Navegación</h3>
+          <ul>
+            <li><a href="../index.html#home">Inicio</a></li>
+            <li><a href="../index.html#about">Perfil</a></li>
+            <li><a href="../index.html#services">Servicios</a></li>
+            <li><a href="../index.html#work">Proyectos</a></li>
+            <li><a href="../index.html#education">Formación</a></li>
+            <li><a href="../index.html#method">Método</a></li>
+            <li><a href="../index.html#contact">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h3>Servicios</h3>
+          <ul>
+            <li>Branding e identidad visual</li>
+            <li>Dirección de arte</li>
+            <li>Estrategia y conceptualización</li>
+            <li>Diseño gráfico y publicitario</li>
+            <li>Generación de contenido con IA</li>
+            <li>Creatividad y resolución de problemas</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h3>Contacto</h3>
+          <ul class="footer__contact">
+            <li><a href="mailto:kristhianlizzardo@gmail.com">kristhianlizzardo@gmail.com</a></li>
+            <li><a href="tel:+584124010520">+58 412 401 0520</a></li>
+            <li>Barcelona, Venezuela</li>
+            <li><a href="https://www.behance.net/kristhianArt" target="_blank" rel="noopener noreferrer">behance.net/kristhianArt</a></li>
+            <li><a href="https://kristhiandesing.com" target="_blank" rel="noopener noreferrer">KristhianDesing.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Kristhian López. Todos los derechos reservados.</p>
+        <p>Diseño gráfico multidisciplinario — Branding · Arte · Estrategia · IA</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema">
+    <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+    <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+  </button>
+
+  <script src="../assets/js/main.js" defer></script>
+  <script src="../assets/js/project.js" defer></script>
+</body>
+</html>
