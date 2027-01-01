@@ -31,8 +31,8 @@ También puedes abrir `index.html` directamente con doble clic.
 ```
 portfolio-clon/
 ├─ index.html                  # Home: hero, cifras, perfil, servicios, skills,
-│                              #   grid de 8 proyectos, educación, método/IA,
-│                              #   banda CTA de contacto y footer
+│                              #   hub extenso de servicios IA (#ia), grid de 8
+│                              #   proyectos, educación, método, CTA y footer
 ├─ contacto.html               # Página propia de contacto: tarjetas directas y
 │                              #   el cuestionario de presupuesto (WhatsApp/correo)
 ├─ proyectos/                  # Páginas individuales de proyecto
@@ -222,6 +222,41 @@ por `file://` y en GitHub Pages, y fue verificada con navegación real del botó
 Hablemos, en 1440, 390, tema oscuro y `file://` (validación, mensaje `wa.me`,
 borrador, limpieza, 0 errores de consola).
 
+## Hub de servicios de inteligencia artificial (`#ia` en el home)
+
+El home incluye una sección extensa de venta de servicios IA, ubicada entre
+Competencias y Proyectos y enlazada desde el ítem **IA** del menú principal
+(desktop y móvil, posición 04; en las páginas internas el enlace es
+`index.html#ia` / `../index.html#ia`) y desde el enlace **Servicios IA** del
+footer de las 10 páginas. Su contenido se inspiró en el análisis de
+higgsfield.ai (suite creativa IA: imagen, video, voz, agentes) y de los perfiles
+`ricardoalmeida.ia` (foto/imagen con IA, prompts y método) y `rafaelfranco.ia`
+(formación y negocio digital con IA), pero con textos y propuestas propias y
+sin copiar su contenido.
+
+Bloques de la sección (clases `iah-*`, estilos al final de `styles.css`):
+
+- **Hero de posicionamiento** («Tu marca, producida con IA y criterio de
+  diseñador»), CTAs a `contacto.html#presupuesto` y WhatsApp, y datos reales
+  del estudio (desde 2011, 8 marcas en el portafolio, branding + IA, entrega
+  revisada).
+- **7 servicios**: branding potenciado con IA; foto de producto/empaque y
+  escenas; contenido para redes y campañas; video/reels/anuncios; biblioteca de
+  prompts y plantillas; capacitación/talleres/mentoría; flujos creativos y
+  automatización.
+- **6 ejemplos reales** del portafolio con enlace al caso: Pata de Gallo
+  (`gallo/4.jpg`, `5.jpg`, `9.jpg`), Monster (`monster/1.jpg`), Pulso y Nítora
+  (portadas), con aviso de que Gallo/Monster son simulaciones conceptuales.
+- **4 paquetes por alcance y sin precios** (Impulso IA, Marca IA destacado,
+  Motor de contenido IA, Equipo IA), cada uno con entregables y CTA al brief.
+- **Proceso de 5 pasos**, **stack de herramientas** (las verificadas
+  Illustrator/Photoshop/Figma/ChatGPT más las familias de IA que el usuario
+  indicó: Claude, Midjourney, Firefly, Gemini/Nano Banana, DALL·E/Leonardo/SD,
+  Runway/Kling/Veo/Higgsfield, CapCut/Canva y voz/avatar), **FAQ** con
+  `<details>` nativo y **CTA final** oscuro al brief y WhatsApp.
+- Responsive verificado en 1440, 1024 y 390 px (menú móvil de 8 ítems, 0
+  desbordes, 18/18 imágenes, acordeón y ancla `#ia` operativos).
+
 ## Contenido
 
 Los datos personales (nombre, título, contacto, formación, competencias, metodología
@@ -260,7 +295,10 @@ de GitHub.
 - Las 8 páginas de proyecto (`gallo`, `monster`, `coyo`, `minerva`, `national`,
   `pulso`, `tajo`, `nitora`), `index.html` y `contacto.html` comparten cabecera,
   menú, CTA y footer; cualquier cambio de navegación debe replicarse en las 10
-  páginas. Los enlaces de contacto apuntan a `contacto.html` en la raíz y a
+  páginas. El menú tiene 8 destinos (Inicio, Perfil, Servicios, **IA**,
+  Proyectos, Formación, Método, Contacto); el menú móvil numera los ítems
+  `01`–`08` con la variable `--i` correspondiente, y el footer incluye
+  «Servicios IA» → `#ia`. Los enlaces de contacto apuntan a `contacto.html` en la raíz y a
   `../contacto.html` desde `proyectos/`; dentro de `contacto.html` los enlaces de
   secciones del home usan `index.html#id`. El paginador de proyectos encadena
   Gallo → Monster → COYO TACO → Cerveza Minerva → National Car Rental → Pulso →

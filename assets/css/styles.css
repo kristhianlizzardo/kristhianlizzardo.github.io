@@ -1924,6 +1924,461 @@ a.work-card { color: inherit; text-decoration: none; cursor: pointer; }
 .work-card:hover .poster img { filter: grayscale(0) contrast(1.03); }
 
 /* ==========================================================================
+   HUB DE SERVICIOS DE INTELIGENCIA ARTIFICIAL (#ia)
+   ========================================================================== */
+.ia-hub { background: var(--bg-soft); }
+
+/* Hero de venta */
+.iah-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: clamp(30px, 4.4vw, 68px);
+  align-items: center;
+  padding-bottom: clamp(46px, 5.4vw, 84px);
+  border-bottom: 1px solid var(--line);
+}
+.iah-hero__title {
+  margin: 14px 0 20px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(38px, 5.1vw, 76px);
+  line-height: 0.98;
+  letter-spacing: 0.004em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.iah-hero__title em {
+  font-style: normal;
+  background: linear-gradient(transparent 60%, var(--accent-soft) 60%);
+  padding: 0 0.06em;
+}
+.iah-hero__lead {
+  max-width: 62ch;
+  font-size: clamp(14.5px, 1.25vw, 17px);
+  line-height: 1.72;
+  color: var(--ink-2);
+}
+.iah-hero__cta { display: flex; flex-wrap: wrap; gap: 13px; margin: 26px 0 30px; }
+.iah-hero__wa { gap: 9px; }
+.iah-hero__wa .icon { width: 16px; height: 16px; }
+.iah-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.iah-facts li { border-top: 1px solid var(--line); padding-top: 12px; min-width: 0; }
+.iah-facts strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(19px, 1.8vw, 25px);
+  line-height: 1.05;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.iah-facts span { display: block; margin-top: 5px; font-size: 11px; line-height: 1.4; color: var(--ink-2); }
+
+.iah-hero__visual { position: relative; min-height: 480px; }
+.iah-hero__img {
+  position: absolute;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  box-shadow: 0 34px 70px -38px rgba(0, 0, 0, 0.55);
+}
+.iah-hero__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s var(--ease-out); }
+.iah-hero__img--a { left: 0; top: 0; width: 66%; height: 76%; z-index: 2; }
+.iah-hero__img--b { right: 0; bottom: 0; width: 48%; height: 56%; z-index: 3; border: 8px solid var(--bg); }
+.iah-hero__visual:hover .iah-hero__img--a img { transform: scale(1.04); }
+.iah-hero__visual:hover .iah-hero__img--b img { transform: scale(1.06); }
+.iah-hero__badge {
+  position: absolute;
+  left: 7%;
+  bottom: 15%;
+  z-index: 5;
+  padding: 13px 17px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  line-height: 1.55;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+}
+
+/* Bloques y títulos */
+.iah-block { margin-top: clamp(52px, 6vw, 92px); }
+.iah-block__head { max-width: 780px; margin-bottom: clamp(26px, 3vw, 42px); }
+.iah-h3 {
+  margin: 12px 0 14px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(25px, 3.1vw, 43px);
+  line-height: 1.03;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.iah-block__sub { max-width: 66ch; font-size: 14.5px; line-height: 1.7; color: var(--ink-2); }
+.iah-note {
+  max-width: 88ch;
+  margin-top: 20px;
+  padding-left: 15px;
+  border-left: 2px solid var(--line);
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.iah-note strong { color: var(--ink); font-weight: 800; }
+
+/* Listas con viñeta cuadrada */
+.iah-svc ul, .iah-pkg ul { display: grid; gap: 9px; }
+.iah-svc li, .iah-pkg li {
+  position: relative;
+  padding-left: 19px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.iah-svc li::before, .iah-pkg li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  background: var(--ink);
+}
+
+/* 01 · Servicios */
+.iah-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.iah-svc {
+  display: flex;
+  flex-direction: column;
+  padding: 27px 24px 25px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  transition: transform 0.3s var(--ease-out), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.iah-svc:hover {
+  transform: translateY(-4px);
+  border-color: var(--ink-2);
+  box-shadow: 0 26px 50px -34px rgba(0, 0, 0, 0.5);
+}
+.iah-svc__num {
+  display: block;
+  margin-bottom: 15px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+.iah-svc h4 { margin: 0 0 10px; font-size: 16.5px; font-weight: 800; line-height: 1.28; color: var(--ink); }
+.iah-svc > p { margin: 0 0 16px; font-size: 13.5px; line-height: 1.68; color: var(--ink-2); }
+
+/* 02 · Mosaico de ejemplos */
+.iah-work {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 232px;
+  gap: 14px;
+}
+.iah-tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: #fff;
+}
+.iah-tile--wide { grid-column: span 2; grid-row: span 2; }
+.iah-tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-out);
+}
+.iah-tile:hover img { transform: scale(1.05); }
+.iah-tile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.86) 0%, rgba(0, 0, 0, 0.28) 42%, rgba(0, 0, 0, 0) 68%);
+  transition: background 0.3s ease;
+}
+.iah-tile:hover::after { background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 48%, rgba(0, 0, 0, 0.05) 75%); }
+.iah-tile__cap {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 18px 18px 16px;
+}
+.iah-tile__tag {
+  margin-bottom: 4px;
+  padding: 5px 9px;
+  background: #fff;
+  color: #0b0b0c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.iah-tile__cap strong { font-size: 15.5px; font-weight: 800; line-height: 1.25; }
+.iah-tile__cap > span:last-child {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.82);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.iah-tile--wide .iah-tile__cap { padding: 26px 26px 22px; }
+.iah-tile--wide .iah-tile__cap strong { font-size: 22px; }
+.iah-tile--wide .iah-tile__cap > span:last-child { font-size: 13.5px; -webkit-line-clamp: 3; }
+
+/* 03 · Paquetes */
+.iah-pkgs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+.iah-pkg {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 23px 24px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.iah-pkg:hover { transform: translateY(-4px); box-shadow: 0 28px 56px -36px rgba(0, 0, 0, 0.55); border-color: var(--ink-2); }
+.iah-pkg__k {
+  margin: 0 0 9px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.iah-pkg h4 { margin: 0 0 10px; font-family: var(--font-display); font-weight: 400; font-size: 25px; line-height: 1; text-transform: uppercase; color: var(--ink); }
+.iah-pkg__for { margin: 0 0 17px; font-size: 12.5px; line-height: 1.62; color: var(--ink-2); }
+.iah-pkg ul { margin: 0 0 8px; }
+.iah-pkg li { font-size: 12px; }
+.iah-pkg__cta { margin-top: auto; padding-top: 22px; align-self: stretch; justify-content: center; text-align: center; }
+.iah-pkg__ribbon {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  padding: 6px 10px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.iah-pkg--feature {
+  --iah-on: #ffffff;
+  --iah-on-2: rgba(255, 255, 255, 0.74);
+  --iah-line: rgba(255, 255, 255, 0.2);
+  background: var(--ink);
+  border-color: var(--ink);
+  box-shadow: 0 34px 70px -40px rgba(0, 0, 0, 0.75);
+}
+[data-theme="dark"] .iah-pkg--feature {
+  --iah-on: #0b0b0c;
+  --iah-on-2: rgba(11, 11, 12, 0.72);
+  --iah-line: rgba(11, 11, 12, 0.22);
+}
+.iah-pkg--feature h4 { color: var(--iah-on); padding-right: 64px; }
+.iah-pkg--feature .iah-pkg__k { color: var(--iah-on-2); }
+.iah-pkg--feature .iah-pkg__for, .iah-pkg--feature li { color: var(--iah-on-2); }
+.iah-pkg--feature li::before { background: var(--iah-on); }
+.iah-pkg--feature .iah-pkg__ribbon { background: var(--iah-on); color: var(--ink); }
+.iah-pkg--feature .iah-pkg__cta { width: 100%; }
+.iah-pkg--feature .btn--accent { background: var(--iah-on); color: var(--ink); }
+.iah-pkg--feature .btn--accent:hover { background: var(--iah-on); color: var(--ink); opacity: 0.88; }
+
+/* 04 · Proceso */
+.iah-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  counter-reset: iahstep;
+}
+.iah-steps li { border-top: 2px solid var(--ink); padding-top: 15px; }
+.iah-steps__n {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--font-display);
+  font-size: 33px;
+  line-height: 1;
+  color: var(--accent);
+}
+.iah-steps h4 { margin: 0 0 7px; font-size: 14px; font-weight: 800; line-height: 1.3; color: var(--ink); }
+.iah-steps p { margin: 0; font-size: 12.5px; line-height: 1.62; color: var(--ink-2); }
+
+/* 05 · Herramientas */
+.iah-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.iah-tools__group { padding: 25px 24px; border: 1px solid var(--line); background: var(--bg); }
+.iah-tools__group h4 {
+  margin: 0 0 15px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.iah-chips { display: flex; flex-wrap: wrap; gap: 9px; }
+.iah-chips li {
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.iah-chips li:hover { border-color: var(--ink); background: var(--bg); }
+
+/* 06 · FAQ */
+.iah-faq { max-width: 880px; display: grid; gap: 10px; }
+.iah-faq__item { border: 1px solid var(--line); background: var(--bg); padding: 0 22px; }
+.iah-faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 19px 0;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+.iah-faq__item summary::-webkit-details-marker { display: none; }
+.iah-faq__item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.iah-faq__icon { position: relative; flex: none; width: 15px; height: 15px; }
+.iah-faq__icon::before, .iah-faq__icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+  transition: transform 0.25s var(--ease-out);
+}
+.iah-faq__icon::before { width: 15px; height: 2px; }
+.iah-faq__icon::after { width: 2px; height: 15px; }
+.iah-faq__item[open] .iah-faq__icon::after { transform: translate(-50%, -50%) scaleY(0); }
+.iah-faq__item p { margin: 0; padding: 0 0 20px; font-size: 13.5px; line-height: 1.72; color: var(--ink-2); }
+
+/* CTA final IA */
+.iah-cta {
+  margin-top: clamp(54px, 6vw, 92px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  align-items: center;
+  gap: clamp(24px, 3.4vw, 48px);
+  padding: clamp(34px, 4.6vw, 62px);
+  background: var(--stats-bg);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.iah-cta::before {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: -120px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 68%);
+  pointer-events: none;
+}
+.iah-cta__copy { position: relative; z-index: 1; }
+.iah-cta__copy h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(26px, 3.1vw, 43px);
+  line-height: 1.02;
+  text-transform: uppercase;
+  color: #fff;
+}
+.iah-cta__copy h3 em { font-style: normal; color: var(--silver); }
+.iah-cta__copy p { margin: 13px 0 0; max-width: 54ch; font-size: 14px; line-height: 1.68; color: rgba(255, 255, 255, 0.72); }
+.iah-cta__actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; }
+.iah-cta .btn--accent { background: #fff; color: #0b0b0c; }
+.iah-cta .btn--accent:hover { background: var(--silver); color: #0b0b0c; }
+.iah-cta__wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 15px 23px;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.iah-cta__wa .icon { width: 16px; height: 16px; }
+.iah-cta__wa:hover { background: #fff; border-color: #fff; color: #0b0b0c; }
+
+/* Responsive IA */
+@media (max-width: 1100px) {
+  .iah-services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .iah-pkgs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .iah-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
+}
+@media (max-width: 920px) {
+  .iah-hero { grid-template-columns: 1fr; gap: 40px; }
+  .iah-hero__visual { min-height: 420px; max-width: 560px; width: 100%; margin-inline: auto; }
+  .iah-work { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 220px; }
+  .iah-tile--wide { grid-column: span 2; grid-row: span 1; }
+  .iah-cta { grid-template-columns: 1fr; }
+  .iah-cta__actions { justify-content: flex-start; }
+}
+@media (max-width: 760px) {
+  .iah-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+  .iah-tools { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .iah-services { grid-template-columns: 1fr; }
+  .iah-pkgs { grid-template-columns: 1fr; }
+  .iah-steps { grid-template-columns: 1fr; gap: 20px; }
+  .iah-work { grid-template-columns: 1fr; grid-auto-rows: 250px; }
+  .iah-tile--wide { grid-column: span 1; }
+  .iah-hero__visual { min-height: 340px; }
+  .iah-hero__badge { left: 4%; bottom: 10%; padding: 11px 14px; font-size: 9.5px; }
+  .iah-faq__item { padding: 0 17px; }
+  .iah-faq__item summary { font-size: 14px; }
+  .iah-cta { padding: 32px 24px; }
+  .iah-cta__actions .btn, .iah-cta__wa { width: 100%; justify-content: center; }
+}
+
+/* ==========================================================================
    SECCIÓN PRESUPUESTO / CUESTIONARIO DE CONTACTO
    ========================================================================== */
 :root { color-scheme: light; }
