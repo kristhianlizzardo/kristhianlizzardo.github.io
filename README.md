@@ -5,8 +5,12 @@ Portfolio personal de **Kristhian López**, diseñador gráfico multidisciplinar
 estático sin dependencias de build ni frameworks.
 
 - **Idioma:** español (`lang="es"`)
-- **Paleta del sitio:** blanco / negro / grises (sin rojo)
-- **Tipografías locales:** Anton (titulares) y Host Grotesk (texto); Oswald en la página de Nítora
+- **Paleta del sitio (shell):** blanco / negro / grises. Los colores propios de cada
+  marca (por ejemplo el rojo lacre y el marfil de Pata de Gallo) aparecen únicamente
+  dentro del contenido de cada caso —muestras, piezas e imágenes—, nunca en la
+  cabecera, el menú, los botones o el footer del portafolio.
+- **Tipografías locales:** Anton (titulares) y Host Grotesk (texto); Oswald en la página
+  de Nítora y Playfair Display Regular (OFL) como muestra tipográfica del caso Gallo.
 - **Funciona con `file://`** y con cualquier servidor estático.
 
 ## Cómo verlo
@@ -27,8 +31,15 @@ También puedes abrir `index.html` directamente con doble clic.
 ```
 portfolio-clon/
 ├─ index.html                  # Home: hero, cifras, perfil, servicios, skills,
-│                              #   grid de 7 proyectos, educación, método/IA, contacto
+│                              #   grid de 8 proyectos, educación, método/IA,
+│                              #   sección de presupuesto/contacto y footer
 ├─ proyectos/                  # Páginas individuales de proyecto
+│  ├─ gallo.html               # Pata de Gallo · Casa de tequila (plantilla del portfolio)
+│  ├─ gallo/                   #   20 JPG, 20 artes POP (SVG+PDF), 20 logos (SVG+PNG),
+│  │                           #   3 redes (PNG+HTML), book.html, Identidad.html,
+│  │                           #   marca.css y PlayfairDisplay_400Regular.ttf
+│  ├─ Pata-de-Gallo-Book.pdf   #   Manual de marca (48 páginas, ~16 MB)
+│  ├─ Pata-de-Gallo-POP.pdf    #   20 artes POP para punto de venta (20 páginas)
 │  ├─ monster.html             # Monster · Cola energizante (plantilla del portfolio)
 │  ├─ monster/                 #   8 JPG de aplicaciones, 3 PNG sociales + HTML, OKO.webp, book.html
 │  ├─ Monster-Book.pdf         #   Book de marca (24 páginas)
@@ -47,10 +58,11 @@ portfolio-clon/
 │  └─ nitora/                  #   36 piezas WebP + oswald.ttf + OFL.txt
 └─ assets/
    ├─ css/
-   │  ├─ styles.css            # Estilos del sitio y del home
+   │  ├─ styles.css            # Estilos del sitio, home y formulario de presupuesto
    │  └─ project.css           # Estilos de las páginas de caso + lightbox
    ├─ js/
    │  ├─ main.js               # Tema, menú móvil, scroll, nav activa, reveals
+   │  ├─ presupuesto.js        # Formulario de presupuesto: valida y compone WhatsApp/correo
    │  └─ project.js            # Lightbox de las páginas de caso (teclado/táctil)
    ├─ fonts/                   # Anton + Host Grotesk (locales)
    └─ img/
@@ -61,11 +73,11 @@ portfolio-clon/
 
 ## Proyectos: páginas individuales, no tarjetas con modal
 
-La sección **Proyectos** del home muestra una cuadrícula de 7 marcas. Al hacer clic
+La sección **Proyectos** del home muestra una cuadrícula de 8 marcas. Al hacer clic
 en cualquier tarjeta se navega a su **propia página**, que incluye el contenido completo
 y todas sus imágenes.
 
-### Marcas de ZIP: Monster, COYO TACO, Cerveza Minerva, National, Pulso, Nítora y TAJO
+### Marcas de ZIP: Pata de Gallo, Monster, COYO TACO, Cerveza Minerva, National, Pulso, Nítora y TAJO
 
 Cada página (`proyectos/<slug>.html`, generada con la plantilla del portfolio) incluye:
 
@@ -78,10 +90,31 @@ Cada página (`proyectos/<slug>.html`, generada con la plantilla del portfolio) 
 - Enlace de atribución a la fuente original.
 
 Los recursos de cada marca se sirven localmente desde `proyectos/<slug>/` (y los books
-en `proyectos/Monster-Book.pdf` y `proyectos/COYO-TACO-Book.pdf`), por lo que el sitio
-no depende de recursos remotos para funcionar.
+en `proyectos/*.pdf`), por lo que el sitio no depende de recursos remotos para funcionar.
 
 ### Detalle por marca
+
+**Pata de Gallo · Casa de tequila** (`proyectos/gallo.html` + `proyectos/gallo/`,
+`Pata-de-Gallo-Book.pdf` y `Pata-de-Gallo-POP.pdf`) es el estudio de identidad para una
+casa de tequila mexicana presentado como **proyecto conceptual de N-A-G-C**. La página,
+con el mismo shell gris/negro del portafolio, organiza el material del ZIP en ocho
+secciones (sistema de marca, la colección, arquitectura conceptual, objetos/tienda/
+servicio, artes POP, archivos maestros, campaña y producción/créditos) y reúne
+**63 piezas en el lightbox común**: 20 escenas JPG (4 botellas de la colección, 4
+espacios y 12 objetos), **20 artes POP** editables con SVG y PDF (cartel, menú, mantel,
+posavasos, pendón, hablador, etc.), **20 logotipos** en SVG y PNG a 4096 px (firmas,
+nombres, patas y sellos en variantes original, negro, marfil y oro) y **3 piezas de
+redes** (1080 × 1350, 1080 × 1920 y 1080 × 1080) con sus plantillas HTML. Incluye el
+manual `Pata-de-Gallo-Book.pdf` de 48 páginas, el `Pata-de-Gallo-POP.pdf` de 20 páginas,
+la presentación original `gallo/Identidad.html` y el manual HTML `gallo/book.html`
+(conservados con su diseño y su tipografía Playfair Display Regular, OFL), y la paleta
+Carbón `#191613`, Lacre `#C52125`, Marfil `#F4E4C9` y Latón `#C6A46A`. El book no indica
+año ni cliente; las sedes, botellas e instalaciones son simulaciones generadas con IA no
+verificadas, los productos no están certificados, no se comprobaron registros de marca ni
+disponibilidad comercial y la segunda ruta cromática de etiquetas no es final. La página
+lo indica en avisos, junto con el aviso de consumo responsable y exclusivo para personas
+adultas. La tarjeta del home usa `proyectos/gallo/3.jpg` y el paginador encadena
+Gallo → Monster.
 
 **Monster · Cola energizante** (`proyectos/monster.html` + `proyectos/monster/`,
 `Monster-Book.pdf`) es un estudio independiente de identidad y envase (N-A-G-C): la
@@ -151,16 +184,27 @@ RTJ.jpg y paleta del cartel), y un archivo fotográfico de 17 imágenes más la
 `Ficha.png`. Incluye enlace a `minerva/Identidad.html` y a la fuente, con el aviso de
 análisis independiente.
 
+## Sección de presupuesto y contacto
+
+El home incluye una sección de presupuesto inspirada en el cuestionario público de
+marcocreativo.es/presupuesto (misma arquitectura de preguntas, con textos propios y
+adaptados a los servicios de Kristhian). Como el sitio es estático y no tiene backend,
+el formulario no hace POST a un servidor: `assets/js/presupuesto.js` valida los campos
+obligatorios, compone un mensaje de texto con todas las respuestas y lo envía por
+**WhatsApp** (`wa.me`) o por **correo** (`mailto:`). Los datos de contacto directos
+son `kristhianlizzardo@gmail.com` y el WhatsApp/teléfono publicado en el sitio.
+
 ## Contenido
 
 Los datos personales (nombre, título, contacto, formación, competencias, metodología
 y herramientas) proceden de la hoja de vida de Kristhian López. El contenido de los
 proyectos (textos, fichas, años e imágenes) procede de los paquetes ZIP de cada marca
-(Monster, COYO TACO, Minerva, National, Pulso, Nítora y TAJO) y se presenta con enlace
-a la fuente cuando aplica. La propuesta de Nítora es conceptual y sus
-fotografías/simulaciones se generaron con IA, según su propio LEEME; en Monster las
-aplicaciones también son simulaciones con IA y el logotipo de referencia se atribuye a
-OKO (2024), sin autorización comercial incluida en el paquete.
+(Pata de Gallo, Monster, COYO TACO, Minerva, National, Pulso, Nítora y TAJO) y se
+presenta con enlace a la fuente cuando aplica. La propuesta de Nítora es conceptual y
+sus fotografías/simulaciones se generaron con IA, según su propio LEEME; en Monster
+las aplicaciones también son simulaciones con IA y el logotipo de referencia se
+atribuye a OKO (2024), sin autorización comercial incluida en el paquete; Pata de
+Gallo es un estudio conceptual sin año ni cliente y con imágenes generadas por IA.
 
 ## Características técnicas
 
@@ -169,18 +213,39 @@ OKO (2024), sin autorización comercial incluida en el paquete.
 - Scroll suave y sección activa en la navegación (IntersectionObserver).
 - Animaciones de entrada respetando `prefers-reduced-motion`.
 - Galerías con `loading="lazy"` y visores propios sin librerías.
+- Formulario de presupuesto sin librerías, con validación nativa y salida por
+  WhatsApp/correo; funciona en `file://` y en GitHub Pages.
 - Responsive verificado en 1440, 1024, 768 y 390 px, sin desbordes horizontales
   ni errores de consola/recursos (salvo el falso positivo del analizador sobre la
   plantilla JS `nitora/'+id+'.webp`, que no es una ruta real).
 
+## Publicación
+
+El repositorio público `kristhianlizzardo/kristhianlizzardo.github.io` se publica con
+GitHub Pages desde la rama `main` en <https://kristhianlizzardo.github.io/>. Publicar
+es hacer commit y `git push origin main`; Pages reconstruye el sitio en ~30–60 s.
+Los archivos PDF grandes (el book de Gallo pesa ~16 MB) entran dentro de los límites
+de GitHub.
+
 ## Notas de mantenimiento
 
-- Las 7 páginas de proyecto (`monster`, `coyo`, `minerva`, `national`, `pulso`,
-  `tajo`, `nitora`) comparten cabecera, menú, CTA y footer con el home; cualquier
-  cambio de navegación debe replicarse en `index.html` y en esas páginas. El paginador
-  encadena Monster → COYO TACO → Cerveza Minerva → National Car Rental → Pulso → TAJO
-  → Nítora → Todos los proyectos.
+- Las 8 páginas de proyecto (`gallo`, `monster`, `coyo`, `minerva`, `national`,
+  `pulso`, `tajo`, `nitora`) comparten cabecera, menú, CTA y footer con el home;
+  cualquier cambio de navegación debe replicarse en `index.html` y en esas páginas.
+  El paginador encadena Gallo → Monster → COYO TACO → Cerveza Minerva → National Car
+  Rental → Pulso → TAJO → Nítora → Todos los proyectos.
 - Las rutas de assets y enlaces en `proyectos/` usan el prefijo `../`; los recursos
   propios de cada marca se referencian como `<slug>/<archivo>`.
+- Los generadores viven fuera del repo, en
+  `…/AppData/Local/Temp/opencode/marco/build-projects/`. **No volver a ejecutar
+  `build-pages.mjs` ni `build-minerva/tajo/pulso.mjs`**: sobrescriben páginas y
+  enlaces editados a mano. `build-gallo.mjs` solo afecta a Gallo: regenera
+  `proyectos/gallo.html`, vuelve a copiar `proyectos/gallo/` desde el ZIP original y
+  reinyecta el favicon en `Identidad.html`, `book.html` y `redes/pieza*.html`; los
+  cambios manuales dentro de `proyectos/gallo/` se perderían al re-ejecutarlo.
+- Verificación antes de publicar: `node verify-refs.mjs` (referencias rotas y
+  caracteres de reemplazo), `node check-case.mjs` (mayúsculas/minúsculas de rutas) y
+  `node verify-pages.mjs <url> <ancho> <alto> <prefijo>` (render, imágenes, lightbox,
+  consola y respuestas HTTP) desde la carpeta `build-projects/`.
 - El contenido y las imágenes de terceros se usan como referencia/portafolio;
   respeta los derechos de autor correspondientes antes de una publicación pública.
