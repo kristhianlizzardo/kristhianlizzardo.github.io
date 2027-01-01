@@ -32,7 +32,9 @@ También puedes abrir `index.html` directamente con doble clic.
 portfolio-clon/
 ├─ index.html                  # Home: hero, cifras, perfil, servicios, skills,
 │                              #   grid de 8 proyectos, educación, método/IA,
-│                              #   sección de presupuesto/contacto y footer
+│                              #   banda CTA de contacto y footer
+├─ contacto.html               # Página propia de contacto: tarjetas directas y
+│                              #   el cuestionario de presupuesto (WhatsApp/correo)
 ├─ proyectos/                  # Páginas individuales de proyecto
 │  ├─ gallo.html               # Pata de Gallo · Casa de tequila (plantilla del portfolio)
 │  ├─ gallo/                   #   20 JPG, 20 artes POP (SVG+PDF), 20 logos (SVG+PNG),
@@ -184,32 +186,41 @@ RTJ.jpg y paleta del cartel), y un archivo fotográfico de 17 imágenes más la
 `Ficha.png`. Incluye enlace a `minerva/Identidad.html` y a la fuente, con el aviso de
 análisis independiente.
 
-## Sección de presupuesto y contacto
+## Página de contacto y presupuesto (`contacto.html`)
 
-El home incluye una sección `#presupuesto` (dentro del área de contacto `#contact`)
-inspirada en el cuestionario público de marcocreativo.es/presupuesto: misma
-arquitectura de preguntas, con textos propios y adaptados a los servicios de
-Kristhian. Son cuatro bloques —Tus datos · Tu producto o servicio · La marca ·
-Inversión y tiempos— con las mismas preguntas del original (nombre, país, cómo nos
-conoció, producto, sector, mercado, tamaño de empresa, plan de negocio, diferencial,
-canales, web, motivo de marca, alcance, nombre, aplicaciones, presupuesto,
-experiencia previa, fecha límite y comentarios), más casillas de alcance ampliadas
-con packaging, redes, campaña y contenido con IA. Los rangos de presupuesto se
-adaptaron a dólares orientativos (de «Aún no lo defino» y «Menos de US$300» hasta
-«Más de US$5.000», con campo libre para otra moneda o monto exacto).
+El botón **Hablemos** de la cabecera (en el home y en las 8 páginas de proyecto),
+el enlace **Contacto** del menú y el botón **Solicitar presupuesto** de la banda
+final del home llevan a la página propia **`contacto.html`** (en las páginas de
+`proyectos/` el enlace es `../contacto.html`; los enlaces de navegación de esa
+página vuelven a `index.html#sección`). Esa página concentra todas las vías de
+contacto y el cuestionario; el home solo conserva una banda CTA resumida.
+
+El cuestionario está inspirado en el formulario público de
+marcocreativo.es/presupuesto: misma arquitectura de preguntas, con textos propios y
+adaptados a los servicios de Kristhian. Son cuatro bloques —Tus datos · Tu producto
+o servicio · La marca · Inversión y tiempos— con las mismas preguntas del original
+(nombre, país, cómo nos conoció, producto, sector, mercado, tamaño de empresa, plan
+de negocio, diferencial, canales, web, motivo de marca, alcance, nombre,
+aplicaciones, presupuesto, experiencia previa, fecha límite y comentarios), más
+casillas de alcance ampliadas con packaging, redes, campaña y contenido con IA. Los
+rangos de presupuesto se adaptaron a dólares orientativos (de «Aún no lo defino» y
+«Menos de US$300» hasta «Más de US$5.000», con campo libre para otra moneda o monto
+exacto).
 
 Como el sitio es estático y no tiene backend, el formulario no hace POST a un
-servidor: `assets/js/presupuesto.js` valida los campos obligatorios (con mensajes,
-estados de error y foco), compone un mensaje de texto ordenado con todas las
-respuestas y lo envía por **WhatsApp** (`https://wa.me/584124010520`) o por
-**correo** (`mailto:kristhianlizzardo@gmail.com`; el texto completo se copia al
-portapapeles por si el cliente de correo recorta el cuerpo). Incluye botón de
-copiar, limpieza en dos clics y borrador local en `localStorage`
-(`kl_brief_draft_v1`, sin el consentimiento y sin el campo trampa). Las tarjetas
-superiores y el footer muestran los mismos datos directos: correo, WhatsApp
-**+58 412 401 0520** y teléfono. El formulario funciona igual por `http://`, por
-`file://` y en GitHub Pages, y fue verificado en 1440, 390, tema oscuro y `file://`
-(validación, mensaje `wa.me`, borrador, limpieza, 0 errores de consola).
+servidor: `assets/js/presupuesto.js` (cargado solo en `contacto.html`) valida los
+campos obligatorios (con mensajes, estados de error y foco), compone un mensaje de
+texto ordenado con todas las respuestas y lo envía por **WhatsApp**
+(`https://wa.me/584124010520`) o por **correo**
+(`mailto:kristhianlizzardo@gmail.com`; el texto completo se copia al portapapeles
+por si el cliente de correo recorta el cuerpo). Incluye botón de copiar, limpieza en
+dos clics y borrador local en `localStorage` (`kl_brief_draft_v1`, sin el
+consentimiento y sin el campo trampa). Las tres tarjetas superiores y el footer
+muestran los mismos datos directos: WhatsApp **+58 412 401 0520**, correo
+`kristhianlizzardo@gmail.com` y teléfono. La página funciona igual por `http://`,
+por `file://` y en GitHub Pages, y fue verificada con navegación real del botón
+Hablemos, en 1440, 390, tema oscuro y `file://` (validación, mensaje `wa.me`,
+borrador, limpieza, 0 errores de consola).
 
 ## Contenido
 
@@ -247,16 +258,22 @@ de GitHub.
 ## Notas de mantenimiento
 
 - Las 8 páginas de proyecto (`gallo`, `monster`, `coyo`, `minerva`, `national`,
-  `pulso`, `tajo`, `nitora`) comparten cabecera, menú, CTA y footer con el home;
-  cualquier cambio de navegación debe replicarse en `index.html` y en esas páginas.
-  El paginador encadena Gallo → Monster → COYO TACO → Cerveza Minerva → National Car
-  Rental → Pulso → TAJO → Nítora → Todos los proyectos.
+  `pulso`, `tajo`, `nitora`), `index.html` y `contacto.html` comparten cabecera,
+  menú, CTA y footer; cualquier cambio de navegación debe replicarse en las 10
+  páginas. Los enlaces de contacto apuntan a `contacto.html` en la raíz y a
+  `../contacto.html` desde `proyectos/`; dentro de `contacto.html` los enlaces de
+  secciones del home usan `index.html#id`. El paginador de proyectos encadena
+  Gallo → Monster → COYO TACO → Cerveza Minerva → National Car Rental → Pulso →
+  TAJO → Nítora → Todos los proyectos.
 - Las rutas de assets y enlaces en `proyectos/` usan el prefijo `../`; los recursos
   propios de cada marca se referencian como `<slug>/<archivo>`.
-- Los generadores viven fuera del repo, en
+- Los generadores y verificadores viven fuera del repo, en
   `…/AppData/Local/Temp/opencode/marco/build-projects/`. **No volver a ejecutar
   `build-pages.mjs` ni `build-minerva/tajo/pulso.mjs`**: sobrescriben páginas y
-  enlaces editados a mano. `build-gallo.mjs` solo afecta a Gallo: regenera
+  enlaces editados a mano. `move-contact.mjs` fue una migración puntual ya aplicada
+  (creó `contacto.html`, movió el formulario y reescribió los enlaces de contacto):
+  no debe re-ejecutarse porque el bloque ya no existe en `index.html`.
+  `build-gallo.mjs` solo afecta a Gallo: regenera
   `proyectos/gallo.html`, vuelve a copiar `proyectos/gallo/` desde el ZIP original y
   reinyecta el favicon en `Identidad.html`, `book.html` y `redes/pieza*.html`; los
   cambios manuales dentro de `proyectos/gallo/` se perderían al re-ejecutarlo.
